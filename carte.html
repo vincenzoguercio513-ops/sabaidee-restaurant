@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La carte — Sabaidee, restaurant laotien à Pontault-Combault</title>
+  <meta name="description" content="La carte complète de Sabaidee : nems, salade de papaye, larb, pad thaï, bo bun, tigre qui pleure, currys, soupes tom yam, menu enfant. Prix et descriptions.">
+  <meta name="theme-color" content="#8e1f1c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Karla:wght@400;500;600;700&family=Noto+Serif+Lao:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header site-header--solid" id="top">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="Sabaidee — retour à l'accueil">
+        <svg class="brand__mark" aria-hidden="true"><use href="assets/img/icons.svg#i-basket"/></svg>
+        <span><span class="brand__name">Sabaidee</span><span class="brand__sub">Laos · Thaï</span></span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Ouvrir le menu">
+          <svg aria-hidden="true"><use href="assets/img/icons.svg#i-menu"/></svg>
+        </button>
+        <div class="nav__panel" id="nav-panel">
+          <ul class="nav__links">
+            <li><a href="index.html#histoire">Notre histoire</a></li>
+            <li><a href="index.html#specialites">Spécialités</a></li>
+            <li><a href="carte.html" aria-current="page">La carte</a></li>
+            <li><a href="index.html#infos">Infos &amp; accès</a></li>
+          </ul>
+          <div class="nav__cta">
+            <a class="btn btn--gold" href="tel:+33979661901">
+              <svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>
+              Réserver
+            </a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="menu-hero" aria-labelledby="menu-title">
+      <div class="pattern" aria-hidden="true"></div>
+      <div class="container">
+        <span class="hero__lao" lang="lo">ເມນູ · ສະບາຍດີ</span>
+        <h1 id="menu-title">La carte</h1>
+        <p>Cuisine du Laos et de Thaïlande, préparée à la commande. Dites-nous si vous l'aimez doux ou bien relevé : le piment maison est servi à part.</p>
+        <div class="menu-hero__actions">
+          <a class="btn btn--gold" href="tel:+33979661901"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Commander à emporter</a>
+          <button class="btn btn--ghost" type="button" onclick="window.print()"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-printer"/></svg>Imprimer la carte</button>
+        </div>
+      </div>
+    </section>
+
+    <nav class="menu-nav" aria-label="Catégories de la carte">
+      <div class="container">
+        <ul class="menu-nav__list" id="menu-nav">
+          <li><a href="#entrees">Entrées</a></li>
+          <li><a href="#salades">Salades</a></li>
+          <li><a href="#aperitifs">Apéritifs Sabaidee</a></li>
+          <li><a href="#specialites">Spécialités</a></li>
+          <li><a href="#phad-ka-phao">Phad Ka Phao</a></li>
+          <li><a href="#bo-bun">Bo Bun</a></li>
+          <li><a href="#pad-thai">Pad Thaï</a></li>
+          <li><a href="#khao-phad">Khao Phad</a></li>
+          <li><a href="#sautes">Plats sautés du chef</a></li>
+          <li><a href="#pasta">Pasta du chef</a></li>
+          <li><a href="#soupes">Soupes &amp; currys</a></li>
+          <li><a href="#enfant">Menu enfant</a></li>
+          <li><a href="#accompagnements">Accompagnements</a></li>
+          <li><a href="#desserts">Desserts &amp; boissons</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="menu-tools">
+        <div class="search">
+          <label for="menu-search">Rechercher un plat</label>
+          <input id="menu-search" type="search" placeholder="Ex. crevettes, papaye, curry…" autocomplete="off" aria-describedby="search-count">
+          <svg aria-hidden="true"><use href="assets/img/icons.svg#i-search"/></svg>
+        </div>
+        <div>
+          <p class="menu-note" id="search-count" aria-live="polite"></p>
+          <div class="legend" aria-label="Légende">
+            <span><span class="badge badge--star">Signature</span> recommandé par la maison</span>
+            <span><span class="badge badge--veg">Végétarien</span></span>
+          </div>
+        </div>
+      </div>
+      <section class="menu-gallery" aria-labelledby="sig-title">
+        <h2 class="sr-only" id="sig-title">Nos plats en images</h2>
+        <ul class="menu-gallery__list">
+          <li><a href="#specialites"><img src="assets/img/tigre-qui-pleure.webp" alt="" width="544" height="532"><span><strong>Tigre qui pleure</strong>22 €</span></a></li>
+          <li><a href="#specialites"><img src="assets/img/poisson-du-jardin.webp" alt="" width="750" height="1000" loading="lazy"><span><strong>Poisson du jardin</strong>19 €</span></a></li>
+          <li><a href="#soupes"><img src="assets/img/tom-yam-koung.webp" alt="" width="750" height="1000" loading="lazy"><span><strong>Tom yam koung</strong>12 €</span></a></li>
+          <li><a href="#pad-thai"><img src="assets/img/pad-thai.webp" alt="" width="545" height="532" loading="lazy"><span><strong>Pad thaï</strong>dès 12 €</span></a></li>
+          <li><a href="#salades"><img src="assets/img/plateau-papaye.webp" alt="" width="562" height="1000" loading="lazy"><span><strong>Salade de papaye</strong>dès 11 €</span></a></li>
+          <li><a href="#sautes"><img src="assets/img/loc-lac.webp" alt="" width="750" height="1000" loading="lazy"><span><strong>Loc lac laotien</strong>14 €</span></a></li>
+          <li><a href="#soupes"><img src="assets/img/curry-rouge-poulet.webp" alt="" width="750" height="1000" loading="lazy"><span><strong>Curry rouge</strong>dès 14 €</span></a></li>
+          <li><a href="#bo-bun"><img src="assets/img/bo-bun.webp" alt="" width="750" height="1000" loading="lazy"><span><strong>Bo bun</strong>4 recettes</span></a></li>
+          <li><a href="#desserts"><img src="assets/img/mangue-riz-gluant.webp" alt="" width="1000" height="750" loading="lazy"><span><strong>Mangue riz gluant</strong>Dessert</span></a></li>
+        </ul>
+      </section>
+
+      <p class="menu-empty" id="menu-empty">Aucun plat ne correspond à votre recherche. Essayez « poulet », « curry » ou « riz ».</p>
+
+    <section class="menu-section" id="entrees" aria-labelledby="t-entrees" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-entrees"><small>Pour commencer</small>Entrées</h2>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/bo-bun.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="nem au poulet  4 pièces, servies avec feuilles de salade, menthe et sauce nem">
+            <div class="menu-item__row"><span class="menu-item__name">Nem au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">5,50&nbsp;€</span></div>
+            <p class="menu-item__desc">4 pièces, servies avec feuilles de salade, menthe et sauce nem</p>
+          </li>
+          <li class="menu-item" data-search="nem aux crevettes  4 pièces, servies avec feuilles de salade, menthe et sauce nem">
+            <div class="menu-item__row"><span class="menu-item__name">Nem aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">6&nbsp;€</span></div>
+            <p class="menu-item__desc">4 pièces, servies avec feuilles de salade, menthe et sauce nem</p>
+          </li>
+          <li class="menu-item" data-search="nem aux légumes  4 pièces, servies avec feuilles de salade, menthe et sauce nem">
+            <div class="menu-item__row"><span class="menu-item__name">Nem aux légumes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">5&nbsp;€</span></div>
+            <p class="menu-item__desc">4 pièces, servies avec feuilles de salade, menthe et sauce nem</p>
+            <div class="menu-item__badges"><span class="badge badge--veg">Végétarien</span></div>
+          </li>
+          <li class="menu-item" data-search="gyoza au poulet  5 pièces, sauce soja">
+            <div class="menu-item__row"><span class="menu-item__name">Gyoza au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">5,50&nbsp;€</span></div>
+            <p class="menu-item__desc">5 pièces, sauce soja</p>
+          </li>
+          <li class="menu-item" data-search="satay au poulet  brochettes de poulet mariné">
+            <div class="menu-item__row"><span class="menu-item__name">Satay au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">7,50&nbsp;€</span></div>
+            <p class="menu-item__desc">Brochettes de poulet mariné</p>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="salades" aria-labelledby="t-salades" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-salades"><small>Fraîches &amp; pilées</small>Salades</h2>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/plateau-papaye.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="salade au poulet frit  salade, tomate, carotte, beignets de poulet, graines de sésame et sauce carotte">
+            <div class="menu-item__row"><span class="menu-item__name">Salade au poulet frit</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">12&nbsp;€</span></div>
+            <p class="menu-item__desc">Salade, tomate, carotte, beignets de poulet, graines de sésame et sauce carotte</p>
+          </li>
+          <li class="menu-item" data-search="salade de crevettes yam koung salade, tomate, crevettes, oignon, ciboulette, coriandre et sauce spéciale">
+            <div class="menu-item__row"><span class="menu-item__name">Salade de crevettes <i lang="lo-Latn">· Yam koung</i></span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">12&nbsp;€</span></div>
+            <p class="menu-item__desc">Salade, tomate, crevettes, oignon, ciboulette, coriandre et sauce spéciale</p>
+          </li>
+          <li class="menu-item" data-search="salade de papaye tam mak houng papaye verte pilée, tomate, citron vert, sauce poisson, couenne de porc frite">
+            <div class="menu-item__row"><span class="menu-item__name">Salade de papaye <i lang="lo-Latn">· Tam mak houng</i></span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">11&nbsp;€</span></div>
+            <p class="menu-item__desc">Papaye verte pilée, tomate, citron vert, sauce poisson, couenne de porc frite</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="salade de riz lao nem tha deua riz frit croustillant, échalote, nem chua, citron vert, coriandre, ciboulette, salade et menthe">
+            <div class="menu-item__row"><span class="menu-item__name">Salade de riz lao <i lang="lo-Latn">· Nem tha deua</i></span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">12&nbsp;€</span></div>
+            <p class="menu-item__desc">Riz frit croustillant, échalote, nem chua, citron vert, coriandre, ciboulette, salade et menthe</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="salade lao sabaidee  salade, tomate, carotte, pâté de porc vietnamien, œuf dur, sauce salade lao">
+            <div class="menu-item__row"><span class="menu-item__name">Salade lao Sabaidee</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">12&nbsp;€</span></div>
+            <p class="menu-item__desc">Salade, tomate, carotte, pâté de porc vietnamien, œuf dur, sauce salade lao</p>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="aperitifs" aria-labelledby="t-aperitifs" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-aperitifs"><small>À grignoter, à partager</small>Apéritifs Sabaidee</h2>
+          <p class="menu-section__intro">Les petites assiettes typiques de la table lao, parfaites avec un panier de riz gluant et une Beer Lao.</p>
+        </div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="salade de bœuf laab seen le larb lao : bœuf, citron vert, échalotes, herbes fraîches">
+            <div class="menu-item__row"><span class="menu-item__name">Salade de bœuf <i lang="lo-Latn">· Laab seen</i></span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Le larb lao : bœuf, citron vert, échalotes, herbes fraîches</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="saucisse lao  saucisse lao parfumée à la citronnelle">
+            <div class="menu-item__row"><span class="menu-item__name">Saucisse lao</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Saucisse lao parfumée à la citronnelle</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="crevettes sabaidee  crevettes à la façon de la maison">
+            <div class="menu-item__row"><span class="menu-item__name">Crevettes Sabaidee</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Crevettes à la façon de la maison</p>
+          </li>
+          <li class="menu-item" data-search="ailes de poulet frit sabaidee  ailes de poulet frites, recette maison">
+            <div class="menu-item__row"><span class="menu-item__name">Ailes de poulet frit Sabaidee</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Ailes de poulet frites, recette maison</p>
+          </li>
+          <li class="menu-item" data-search="ailes de poulet frit classique  ailes de poulet frites">
+            <div class="menu-item__row"><span class="menu-item__name">Ailes de poulet frit classique</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Ailes de poulet frites</p>
+          </li>
+          <li class="menu-item" data-search="bœuf séché neua ded diew bœuf séché au soleil puis frit, à grignoter">
+            <div class="menu-item__row"><span class="menu-item__name">Bœuf séché <i lang="lo-Latn">· Neua ded diew</i></span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Bœuf séché au soleil puis frit, à grignoter</p>
+          </li>
+          <li class="menu-item" data-search="crevettes crues kung sae nam pa crevettes crues marinées, sauce pimentée">
+            <div class="menu-item__row"><span class="menu-item__name">Crevettes crues <i lang="lo-Latn">· Kung sae nam pa</i></span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Crevettes crues marinées, sauce pimentée</p>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="specialites" aria-labelledby="t-specialites" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-specialites"><small>Les signatures de la maison</small>Spécialités</h2>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/tigre-qui-pleure.webp" alt="" width="120" height="120" loading="lazy"><img src="assets/img/poisson-du-jardin.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="tigre qui pleure  bol de riz, entrecôte, sauce tamarin, sauce piment maison">
+            <div class="menu-item__row"><span class="menu-item__name">Tigre qui pleure</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">22&nbsp;€</span></div>
+            <p class="menu-item__desc">Bol de riz, entrecôte, sauce tamarin, sauce piment maison</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="poisson du jardin  filet de bar frit, citronnelle, ciboulette, noix de cajou, sauce du jardin">
+            <div class="menu-item__row"><span class="menu-item__name">Poisson du jardin</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">19&nbsp;€</span></div>
+            <p class="menu-item__desc">Filet de bar frit, citronnelle, ciboulette, noix de cajou, sauce du jardin</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="plateau salade de papaye  salade de papaye verte, pad thaï, vermicelles de riz, saucisse lao, bœuf séché, couenne de porc frite, pâté de porc, poulet frit, porc séché">
+            <div class="menu-item__row"><span class="menu-item__name">Plateau salade de papaye</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">35&nbsp;€</span></div>
+            <p class="menu-item__desc">Salade de papaye verte, pad thaï, vermicelles de riz, saucisse lao, bœuf séché, couenne de porc frite, pâté de porc, poulet frit, porc séché</p>
+            <div class="menu-item__badges"><span class="badge">À partager</span></div>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="phad-ka-phao" aria-labelledby="t-phad-ka-phao" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-phad-ka-phao"><small>Sauté au basilic thaï</small>Phad Ka Phao</h2>
+          <p class="menu-section__intro">Le grand classique sauté au wok, au basilic sacré et à l&#x27;ail, servi avec du riz.</p>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/riz-crevettes.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="phad ka phao au poulet  poulet sauté au basilic thaï, ail et piment">
+            <div class="menu-item__row"><span class="menu-item__name">Phad ka phao au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Poulet sauté au basilic thaï, ail et piment</p>
+          </li>
+          <li class="menu-item" data-search="phad ka phao aux crevettes  crevettes sautées au basilic thaï, ail et piment">
+            <div class="menu-item__row"><span class="menu-item__name">Phad ka phao aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Crevettes sautées au basilic thaï, ail et piment</p>
+          </li>
+          <li class="menu-item" data-search="phad ka phao au porc  porc sauté au basilic thaï, ail et piment">
+            <div class="menu-item__row"><span class="menu-item__name">Phad ka phao au porc</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Porc sauté au basilic thaï, ail et piment</p>
+          </li>
+          <li class="menu-item" data-search="phad ka phao tofu  tofu sauté au basilic thaï, ail et piment">
+            <div class="menu-item__row"><span class="menu-item__name">Phad ka phao tofu</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Tofu sauté au basilic thaï, ail et piment</p>
+            <div class="menu-item__badges"><span class="badge badge--veg">Végétarien</span></div>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="bo-bun" aria-labelledby="t-bo-bun" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-bo-bun"><small>Vermicelles &amp; herbes</small>Bo Bun</h2>
+          <p class="menu-section__intro">Vermicelles de riz, crudités, herbes fraîches, cacahuètes et sauce nem.</p>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/bo-bun.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="bo bun au poulet  vermicelles de riz, poulet sauté, crudités et herbes">
+            <div class="menu-item__row"><span class="menu-item__name">Bo bun au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Vermicelles de riz, poulet sauté, crudités et herbes</p>
+          </li>
+          <li class="menu-item" data-search="bo bun aux crevettes  vermicelles de riz, crevettes sautées, crudités et herbes">
+            <div class="menu-item__row"><span class="menu-item__name">Bo bun aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Vermicelles de riz, crevettes sautées, crudités et herbes</p>
+          </li>
+          <li class="menu-item" data-search="bo bun au bœuf  vermicelles de riz, bœuf sauté, crudités et herbes">
+            <div class="menu-item__row"><span class="menu-item__name">Bo bun au bœuf</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Vermicelles de riz, bœuf sauté, crudités et herbes</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="bo bun veggi  vermicelles de riz, légumes, crudités et herbes">
+            <div class="menu-item__row"><span class="menu-item__name">Bo bun veggi</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Vermicelles de riz, légumes, crudités et herbes</p>
+            <div class="menu-item__badges"><span class="badge badge--veg">Végétarien</span></div>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="pad-thai" aria-labelledby="t-pad-thai" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-pad-thai"><small>Nouilles sautées au tamarin</small>Pad Thaï</h2>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/pad-thai.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="pad thaï spécial  pâtes de riz, crevettes, seiche, omelette, sauce tamarin, soja, cacahuètes, ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Pad thaï spécial</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">17&nbsp;€</span></div>
+            <p class="menu-item__desc">Pâtes de riz, crevettes, seiche, omelette, sauce tamarin, soja, cacahuètes, ciboulette, coriandre</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="pad thaï au poulet  pâtes de riz, poulet, œuf, sauce tamarin, soja, cacahuètes, ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Pad thaï au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">13&nbsp;€</span></div>
+            <p class="menu-item__desc">Pâtes de riz, poulet, œuf, sauce tamarin, soja, cacahuètes, ciboulette, coriandre</p>
+          </li>
+          <li class="menu-item" data-search="pad thaï aux crevettes  pâtes de riz, crevettes, œuf, sauce tamarin, soja, cacahuètes, ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Pad thaï aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Pâtes de riz, crevettes, œuf, sauce tamarin, soja, cacahuètes, ciboulette, coriandre</p>
+          </li>
+          <li class="menu-item" data-search="pad thaï au bœuf  pâtes de riz, bœuf, œuf, sauce tamarin, soja, cacahuètes, ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Pad thaï au bœuf</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Pâtes de riz, bœuf, œuf, sauce tamarin, soja, cacahuètes, ciboulette, coriandre</p>
+          </li>
+          <li class="menu-item" data-search="pad thaï veggi  pâtes de riz, légumes, tofu, œuf, sauce tamarin, soja, cacahuètes, ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Pad thaï veggi</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">12&nbsp;€</span></div>
+            <p class="menu-item__desc">Pâtes de riz, légumes, tofu, œuf, sauce tamarin, soja, cacahuètes, ciboulette, coriandre</p>
+            <div class="menu-item__badges"><span class="badge badge--veg">Végétarien</span></div>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="khao-phad" aria-labelledby="t-khao-phad" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-khao-phad"><small>Riz sauté au wok</small>Khao Phad</h2>
+        </div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="khao phad au poulet  riz sauté, poulet, œuf, kai lan (brocoli chinois), ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Khao phad au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">13&nbsp;€</span></div>
+            <p class="menu-item__desc">Riz sauté, poulet, œuf, kai lan (brocoli chinois), ciboulette, coriandre</p>
+          </li>
+          <li class="menu-item" data-search="khao phad aux crevettes  riz sauté, crevettes, œuf, kai lan (brocoli chinois), ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Khao phad aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Riz sauté, crevettes, œuf, kai lan (brocoli chinois), ciboulette, coriandre</p>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="sautes" aria-labelledby="t-sautes" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-sautes"><small>Servis avec riz blanc</small>Plats sautés du chef</h2>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/loc-lac.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="loc lac laotien  riz blanc, bœuf, œuf, tomate, oignons">
+            <div class="menu-item__row"><span class="menu-item__name">Loc lac laotien</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Riz blanc, bœuf, œuf, tomate, oignons</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="porc croustillant sabaidee  riz blanc, porc croustillant, ail et piment frits">
+            <div class="menu-item__row"><span class="menu-item__name">Porc croustillant Sabaidee</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Riz blanc, porc croustillant, ail et piment frits</p>
+          </li>
+          <li class="menu-item" data-search="phad curry au poulet  riz blanc, poulet sauté à la sauce curry et œuf, oignon, ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Phad curry au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">13&nbsp;€</span></div>
+            <p class="menu-item__desc">Riz blanc, poulet sauté à la sauce curry et œuf, oignon, ciboulette, coriandre</p>
+          </li>
+          <li class="menu-item" data-search="phad curry aux crevettes  riz blanc, crevettes sautées à la sauce curry et œuf, oignon, ciboulette, coriandre">
+            <div class="menu-item__row"><span class="menu-item__name">Phad curry aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Riz blanc, crevettes sautées à la sauce curry et œuf, oignon, ciboulette, coriandre</p>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="pasta" aria-labelledby="t-pasta" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-pasta"><small>Le wok rencontre les spaghettis</small>Pasta du chef</h2>
+        </div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="spaghetti kee mao au poulet  spaghettis sautés à la sauce basilic, poulet et feuilles de basilic">
+            <div class="menu-item__row"><span class="menu-item__name">Spaghetti kee mao au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">13&nbsp;€</span></div>
+            <p class="menu-item__desc">Spaghettis sautés à la sauce basilic, poulet et feuilles de basilic</p>
+          </li>
+          <li class="menu-item" data-search="spaghetti kee mao aux crevettes  spaghettis sautés à la sauce basilic, crevettes et feuilles de basilic">
+            <div class="menu-item__row"><span class="menu-item__name">Spaghetti kee mao aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Spaghettis sautés à la sauce basilic, crevettes et feuilles de basilic</p>
+          </li>
+          <li class="menu-item" data-search="spaghetti tom yam poulet  spaghettis sautés à la sauce tom yam, poulet">
+            <div class="menu-item__row"><span class="menu-item__name">Spaghetti tom yam poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">13&nbsp;€</span></div>
+            <p class="menu-item__desc">Spaghettis sautés à la sauce tom yam, poulet</p>
+          </li>
+          <li class="menu-item" data-search="spaghetti tom yam crevettes  spaghettis sautés à la sauce tom yam, crevettes">
+            <div class="menu-item__row"><span class="menu-item__name">Spaghetti tom yam crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Spaghettis sautés à la sauce tom yam, crevettes</p>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="soupes" aria-labelledby="t-soupes" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-soupes"><small>Au lait de coco</small>Soupes &amp; currys</h2>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/curry-rouge-poulet.webp" alt="" width="120" height="120" loading="lazy"><img src="assets/img/tom-yam-koung.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="curry rouge au poulet  avec bol de riz. curry rouge, poulet, lait de coco, aubergine thaï, haricots verts, bambou, basilic">
+            <div class="menu-item__row"><span class="menu-item__name">Curry rouge au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Avec bol de riz. Curry rouge, poulet, lait de coco, aubergine thaï, haricots verts, bambou, basilic</p>
+          </li>
+          <li class="menu-item" data-search="curry vert au poulet  avec bol de riz. curry vert, poulet, lait de coco, aubergine thaï, haricots verts, bambou, basilic">
+            <div class="menu-item__row"><span class="menu-item__name">Curry vert au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">14&nbsp;€</span></div>
+            <p class="menu-item__desc">Avec bol de riz. Curry vert, poulet, lait de coco, aubergine thaï, haricots verts, bambou, basilic</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="curry rouge aux crevettes  avec bol de riz. curry rouge, crevettes, lait de coco, aubergine thaï, haricots verts, bambou, basilic">
+            <div class="menu-item__row"><span class="menu-item__name">Curry rouge aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">15&nbsp;€</span></div>
+            <p class="menu-item__desc">Avec bol de riz. Curry rouge, crevettes, lait de coco, aubergine thaï, haricots verts, bambou, basilic</p>
+          </li>
+          <li class="menu-item" data-search="curry vert aux crevettes  avec bol de riz. curry vert, crevettes, lait de coco, aubergine thaï, haricots verts, bambou, basilic">
+            <div class="menu-item__row"><span class="menu-item__name">Curry vert aux crevettes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">15&nbsp;€</span></div>
+            <p class="menu-item__desc">Avec bol de riz. Curry vert, crevettes, lait de coco, aubergine thaï, haricots verts, bambou, basilic</p>
+          </li>
+          <li class="menu-item" data-search="soupe tom yam koung  soupe au tamarin, crevettes, lait de coco, champignons lao">
+            <div class="menu-item__row"><span class="menu-item__name">Soupe tom yam koung</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price">12&nbsp;€</span></div>
+            <p class="menu-item__desc">Soupe au tamarin, crevettes, lait de coco, champignons lao</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="enfant" aria-labelledby="t-enfant" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-enfant"><small>Pour les petits gourmands</small>Menu enfant</h2>
+        </div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="pad thaï au poulet  portion enfant">
+            <div class="menu-item__row"><span class="menu-item__name">Pad thaï au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Portion enfant</p>
+          </li>
+          <li class="menu-item" data-search="nouilles sautées au poulet  portion enfant">
+            <div class="menu-item__row"><span class="menu-item__name">Nouilles sautées au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Portion enfant</p>
+          </li>
+          <li class="menu-item" data-search="riz sauté au poulet  portion enfant">
+            <div class="menu-item__row"><span class="menu-item__name">Riz sauté au poulet</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Portion enfant</p>
+          </li>
+          <li class="menu-item" data-search="riz et poulet pané frit  portion enfant">
+            <div class="menu-item__row"><span class="menu-item__name">Riz et poulet pané frit</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Portion enfant</p>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="accompagnements" aria-labelledby="t-accompagnements" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-accompagnements"><small>Pour compléter</small>Accompagnements</h2>
+        </div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="riz nature  ">
+            <div class="menu-item__row"><span class="menu-item__name">Riz nature</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <div class="menu-item__badges"><span class="badge badge--veg">Végétarien</span></div>
+          </li>
+          <li class="menu-item" data-search="riz gluant khao niao servi dans son panier en bambou">
+            <div class="menu-item__row"><span class="menu-item__name">Riz gluant <i lang="lo-Latn">· Khao niao</i></span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Servi dans son panier en bambou</p>
+            <div class="menu-item__badges"><span class="badge badge--veg">Végétarien</span></div>
+          </li>
+          <li class="menu-item" data-search="riz rouge  ">
+            <div class="menu-item__row"><span class="menu-item__name">Riz rouge</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <div class="menu-item__badges"><span class="badge badge--veg">Végétarien</span></div>
+          </li>
+          <li class="menu-item" data-search="riz sauté à la sauce tomate, œuf  ">
+            <div class="menu-item__row"><span class="menu-item__name">Riz sauté à la sauce tomate, œuf</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+          </li>
+          <li class="menu-item" data-search="nouilles sautées  ">
+            <div class="menu-item__row"><span class="menu-item__name">Nouilles sautées</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+          </li>
+          <li class="menu-item" data-search="nouilles sautées, œuf, légumes  ">
+            <div class="menu-item__row"><span class="menu-item__name">Nouilles sautées, œuf, légumes</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+          </li>
+          <li class="menu-item" data-search="légumes sautés  ">
+            <div class="menu-item__row"><span class="menu-item__name">Légumes sautés</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <div class="menu-item__badges"><span class="badge badge--veg">Végétarien</span></div>
+          </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" id="desserts" aria-labelledby="t-desserts" data-menu-section>
+      <div class="menu-section__head">
+        <div>
+          <h2 class="menu-section__title" id="t-desserts"><small>Pour finir en douceur</small>Desserts &amp; boissons</h2>
+          <p class="menu-section__intro">Desserts traditionnels lao selon l&#x27;arrivage, à découvrir sur place.</p>
+        </div>
+        <div class="menu-section__photos" aria-hidden="true"><img src="assets/img/mangue-riz-gluant.webp" alt="" width="120" height="120" loading="lazy"></div>
+      </div>
+      <ul class="menu-list">
+          <li class="menu-item" data-search="mangue riz gluant  mangue fraîche, riz gluant au lait de coco, sésame noir">
+            <div class="menu-item__row"><span class="menu-item__name">Mangue riz gluant</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Mangue fraîche, riz gluant au lait de coco, sésame noir</p>
+            <div class="menu-item__badges"><span class="badge badge--star">Signature</span></div>
+          </li>
+          <li class="menu-item" data-search="desserts lao traditionnels  selon la saison, demandez la sélection du moment">
+            <div class="menu-item__row"><span class="menu-item__name">Desserts lao traditionnels</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Selon la saison, demandez la sélection du moment</p>
+          </li>
+          <li class="menu-item" data-search="thé glacé  ">
+            <div class="menu-item__row"><span class="menu-item__name">Thé glacé</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+          </li>
+          <li class="menu-item" data-search="beer lao  la bière nationale du laos">
+            <div class="menu-item__row"><span class="menu-item__name">Beer Lao</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">La bière nationale du Laos</p>
+          </li>
+          <li class="menu-item" data-search="vins &amp; champagne  une petite sélection pour accompagner le repas">
+            <div class="menu-item__row"><span class="menu-item__name">Vins &amp; champagne</span><span class="menu-item__dots" aria-hidden="true"></span><span class="menu-item__price menu-item__price--na">Prix au restaurant</span></div>
+            <p class="menu-item__desc">Une petite sélection pour accompagner le repas</p>
+          </li>
+      </ul>
+    </section>
+
+      <aside class="menu-footer-cta" aria-labelledby="cta-title">
+        <div class="pattern" aria-hidden="true" style="opacity:.07"></div>
+        <h2 id="cta-title">Une envie ? On s'occupe du reste.</h2>
+        <p>Réservez votre table ou passez commande à emporter par téléphone. Livraison possible via Deliveroo.</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold btn--lg" href="tel:+33979661901"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>09 79 66 19 01</a>
+          <a class="btn btn--ghost btn--lg" href="https://deliveroo.fr/fr/menu/paris/pontault-combault/sabaidee-pontault-combault" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-bike"/></svg>Livraison Deliveroo</a>
+        </div>
+        <p style="margin-top:20px;font-size:.8125rem;opacity:.75">Menu et tarifs donnés à titre indicatif, susceptibles d'évoluer. Allergies : parlez-en à notre équipe.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__bottom" style="margin-top:0;border-top:0;padding-top:0">
+        <a class="brand" href="index.html">
+          <svg class="brand__mark" aria-hidden="true"><use href="assets/img/icons.svg#i-basket"/></svg>
+          <span><span class="brand__name">Sabaidee</span><span class="brand__sub">61 av. Charles Rouxel · Pontault-Combault</span></span>
+        </a>
+        <span>Mar – Sam · 12h00 – 14h30 · 19h00 – 22h30 · <a href="tel:+33979661901">09 79 66 19 01</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" id="mobile-bar">
+    <a class="btn btn--gold" href="#top"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-book"/></svg>Catégories</a>
+    <a class="btn" href="tel:+33979661901"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Appeler</a>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/carte.js" defer></script>
+</body>
+</html>
