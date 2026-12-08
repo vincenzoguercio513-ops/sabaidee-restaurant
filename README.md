@@ -1,7 +1,7 @@
 # Sabaidee — site du restaurant
 
 Site statique du restaurant **Sabaidee** (ສະບາຍດີ), cuisine laotienne et thaïlandaise,
-61 avenue Charles Rouxel, 77340 Pontault-Combault.
+71 avenue Charles Rouxel, 77340 Pontault-Combault.
 
 - `index.html` : accueil (histoire, spécialités, culture lao, galerie, avis, horaires, accès)
 - `carte.html` : la carte complète, avec catégories, recherche et version imprimable
