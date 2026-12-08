@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Emblème Sabaidee : panier à riz gluant doré">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe6a2"/>
+      <stop offset=".45" stop-color="#e0b24f"/>
+      <stop offset="1" stop-color="#94681c"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbe6a2"/>
+      <stop offset=".5" stop-color="#c8962e"/>
+      <stop offset="1" stop-color="#f3d27a"/>
+    </linearGradient>
+    <clipPath id="body"><path d="M66 92h68l-8 56H74z"/></clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="#0c0a09"/>
+  <circle cx="100" cy="100" r="92" fill="none" stroke="url(#ring)" stroke-width="5"/>
+  <circle cx="100" cy="100" r="84" fill="none" stroke="url(#ring)" stroke-width="1.2" opacity=".7"/>
+  <!-- couvercle (riz gluant qui dépasse) -->
+  <path d="M68 80c0-10 8-19 14-21 3-6 9-9 13-7 4-4 11-4 15 0 6-1 12 3 13 9 7 3 11 11 9 19z" fill="url(#g)"/>
+  <rect x="62" y="80" width="76" height="12" rx="3" fill="url(#g)"/>
+  <path d="M62 86h76" stroke="#0c0a09" stroke-width="1.4" opacity=".5"/>
+  <!-- corps tressé -->
+  <path d="M66 92h68l-8 56H74z" fill="url(#g)"/>
+  <g clip-path="url(#body)" stroke="#0c0a09" stroke-width="2.2" opacity=".85">
+    <path d="M40 92l60 60M52 92l60 60M64 92l60 60M76 92l60 60M88 92l60 60M28 92l60 60M16 92l60 60"/>
+    <path d="M160 92l-60 60M148 92l-60 60M136 92l-60 60M124 92l-60 60M112 92l-60 60M172 92l-60 60M184 92l-60 60"/>
+  </g>
+  <!-- pied -->
+  <path d="M74 148h52l4 10H70z" fill="url(#g)"/>
+  <rect x="68" y="158" width="64" height="5" rx="2" fill="url(#g)"/>
+</svg>

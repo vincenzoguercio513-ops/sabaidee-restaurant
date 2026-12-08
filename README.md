@@ -1,9 +1,14 @@
 # Sabaidee — site du restaurant
 
-Site statique du restaurant **Sabaidee** (ສະບາຍດີ), cuisine laotienne et thaïlandaise,
-71 avenue Charles Rouxel, 77340 Pontault-Combault.
+Site statique du restaurant **Sa Bai Dee** (ສະບາຍດີ), cuisine du Laos,
+71 avenue Charles Rouxel, 77340 Pontault-Combault. Ouvert du mardi au dimanche,
+12h–14h30 et 19h–22h30.
 
-- `index.html` : accueil (histoire, spécialités, culture lao, galerie, avis, horaires, accès)
+Identité visuelle : noir et or, emblème au panier de riz gluant (tip khao), fleur de
+frangipanier (dok champa), stupa That Luang. Typographies Cormorant Garamond, Montserrat,
+Arvo (logotype) et Great Vibes (accroches).
+
+- `index.html` : accueil (la maison, incontournables, formules, le lieu, avis, horaires, accès)
 - `carte.html` : la carte complète, avec catégories, recherche et version imprimable
 - `assets/` : styles, scripts, icônes et photos (WebP)
 
@@ -19,7 +24,7 @@ python tools/build_menu.py
 ```
 
 `carte.html` est régénéré à partir de `tools/carte.template.html`.
-Un prix laissé à `None` s'affiche « Prix au restaurant ».
+Les prix viennent de la carte publiée sur Instagram (septembre 2026). Un prix laissé à `None` s'affiche « Prix au restaurant ».
 
 ## Lancer en local
 

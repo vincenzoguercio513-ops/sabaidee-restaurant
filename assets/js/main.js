@@ -68,7 +68,7 @@
 
     if (status) {
       var services = [[12 * 60, 14 * 60 + 30], [19 * 60, 22 * 60 + 30]];
-      var openDay = day >= 2 && day <= 6;
+      var openDay = day !== 1; /* fermé le lundi */
       var open = openDay && services.some(function (s) { return mins >= s[0] && mins < s[1]; });
       var msg;
       if (open) {
@@ -78,7 +78,7 @@
       } else if (openDay && mins >= services[0][1] && mins < services[1][0]) {
         msg = 'Fermé · réouvre à 19h00';
       } else {
-        msg = 'Fermé · ouvre ' + (day === 6 || day === 0 ? 'mardi' : day === 1 ? 'demain' : 'demain') + ' à 12h00';
+        msg = 'Fermé · ouvre ' + (day === 0 ? 'mardi' : 'demain') + ' à 12h00';
       }
       status.textContent = msg;
       status.classList.add(open ? 'is-open' : 'is-closed');

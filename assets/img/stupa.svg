@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 220" fill="none" stroke="#d4a640" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Silhouette inspirée du That Luang de Vientiane -->
+  <path d="M8 212h144M14 204h132v8M22 192h116v12"/>
+  <path d="M30 192v-14h100v14M30 178h100"/>
+  <!-- petites flèches latérales -->
+  <path d="M36 178v-22M36 156c0-6 2-12 0-22 -2 10 0 16 0 22M124 178v-22M124 156c0-6 2-12 0-22-2 10 0 16 0 22"/>
+  <path d="M52 178v-16M52 162c0-4 1.5-9 0-16-1.5 7 0 12 0 16M108 178v-16M108 162c0-4 1.5-9 0-16-1.5 7 0 12 0 16"/>
+  <!-- corps en bulbe de lotus -->
+  <path d="M60 178v-12h40v12"/>
+  <path d="M62 166c-2-18 8-30 18-36 10 6 20 18 18 36"/>
+  <path d="M68 166c0-12 6-22 12-26 6 4 12 14 12 26"/>
+  <!-- flèche centrale -->
+  <path d="M72 130h16v-8H72zM74 122c2-30 4-60 6-110 2 50 4 80 6 110"/>
+  <path d="M75 108h10M76 94h8M77 80h6M78 66h4"/>
+  <circle cx="80" cy="10" r="2.2" fill="#d4a640"/>
+</svg>

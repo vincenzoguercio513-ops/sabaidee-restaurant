@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240">
+  <defs>
+    <radialGradient id="p" cx="0" cy="0" r="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eaa21c"/>
+      <stop offset=".28" stop-color="#f6c94e"/>
+      <stop offset=".52" stop-color="#fdefc6"/>
+      <stop offset=".75" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </radialGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3f7a3c"/>
+      <stop offset="1" stop-color="#1d3f21"/>
+    </linearGradient>
+    <g id="petal">
+      <path d="M0 0C-20-6-34-30-24-50-16-64 6-66 18-54 30-40 24-16 0 0Z" fill="url(#p)" stroke="#e9dcc2" stroke-width=".8"/>
+    </g>
+    <g id="flower">
+      <use href="#petal"/>
+      <use href="#petal" transform="rotate(72)"/>
+      <use href="#petal" transform="rotate(144)"/>
+      <use href="#petal" transform="rotate(216)"/>
+      <use href="#petal" transform="rotate(288)"/>
+      <circle r="5" fill="#e39a16"/>
+    </g>
+  </defs>
+  <!-- feuilles -->
+  <path d="M120 130C150 70 220 50 250 60 236 110 180 150 120 130Z" fill="url(#l)"/>
+  <path d="M122 129C170 104 214 80 246 62" stroke="#8fc07f" stroke-width="1.6" fill="none" opacity=".6"/>
+  <path d="M110 140C70 190 20 210 4 200 12 160 60 130 110 140Z" fill="url(#l)"/>
+  <path d="M108 141C70 164 34 186 8 199" stroke="#8fc07f" stroke-width="1.6" fill="none" opacity=".6"/>
+  <path d="M130 150C170 170 196 214 190 236 150 230 126 196 130 150Z" fill="url(#l)"/>
+  <!-- fleurs -->
+  <use href="#flower" transform="translate(104 108) rotate(-12)"/>
+  <use href="#flower" transform="translate(178 160) rotate(20) scale(.72)"/>
+</svg>
