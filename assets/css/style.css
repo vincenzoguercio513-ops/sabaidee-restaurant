@@ -218,6 +218,19 @@ h1, h2, h3, h4 { margin: 0; font-weight: 600; line-height: 1.05; }
   .opening__sub { letter-spacing: .3em; }
 }
 
+/* Cadre doré à coins ornés */
+.frame { position: relative; padding: 14px; border: 1px solid var(--line); }
+.frame::before { content: ""; position: absolute; inset: 6px; border: 1px solid var(--line-soft); pointer-events: none; z-index: 2; }
+.frame__c { position: absolute; width: 54px; height: 54px; z-index: 3; pointer-events: none; }
+.frame__c--tl { top: -8px; left: -8px; }
+.frame__c--tr { top: -8px; right: -8px; transform: scaleX(-1); }
+.frame__c--bl { bottom: -8px; left: -8px; transform: scaleY(-1); }
+.frame__c--br { bottom: -8px; right: -8px; transform: scale(-1, -1); }
+
+/* Photo en arche (carte) */
+.arch { border-radius: 999px 999px 0 0; overflow: hidden; border: 1px solid var(--line); padding: 8px; }
+.arch img { width: 100%; height: 100%; object-fit: cover; border-radius: 999px 999px 0 0; }
+
 /* ---------- Slogan défilant ---------- */
 .marquee { overflow: hidden; border-block: 1px solid var(--line-soft); background: var(--ink-2); padding: 26px 0; }
 .marquee__track { display: flex; align-items: center; gap: 40px; width: max-content; animation: marquee 60s linear infinite; }
@@ -574,3 +587,30 @@ html.lenis, html.lenis body { height: auto; }
 [data-spin] { rotate: var(--rot, 0deg); }
 [data-drift] { translate: var(--px, 0px) 0; }
 [data-fade] { opacity: var(--fade, 1); translate: 0 var(--fy, 0px); }
+
+/* Libellés : casse normale, sans espacement forcé ni ornements (le logo et
+   les titres de rubriques de la carte gardent les capitales du menu imprimé) */
+.btn { text-transform: none; letter-spacing: .01em; font-size: .9375rem; }
+.btn--sm { font-size: .875rem; }
+.nav__list a, .site-footer__nav a, .menu-nav__list a { text-transform: none; letter-spacing: .01em; font-size: .875rem; font-weight: 500; }
+.opening__ribbon b, .offer__name, .score__meta, .quote-src, .info__cell h3, .status,
+.menu-cover__hours span, .search label, .menu-group, .menu-call__cats li {
+  text-transform: none; letter-spacing: .01em;
+}
+.opening__ribbon b { font-size: .8125rem; }
+.offer__name { font-size: 1rem; }
+.offer__price, .score__num { color: var(--gold-hi); }
+.offer__list li::before { content: none; }
+.offer__list li { display: block; }
+.menu-call__cats { gap: 6px 26px; }
+.menu-call__cats li { font-size: .9375rem; font-weight: 500; }
+.menu-call__cats li + li::before { content: none; }
+.score__meta { font-size: .875rem; color: var(--cream-dim); text-underline-offset: 4px; }
+.score__meta:hover { color: var(--gold-hi); }
+.quote-src { font-size: .875rem; font-weight: 500; }
+.info__cell h3 { font-size: .9375rem; }
+.status { font-size: .8125rem; }
+.menu-cover__hours span { font-size: .9375rem; font-weight: 500; }
+.search label, .menu-group { font-size: .875rem; }
+.themes { display: block; max-width: 56ch; margin: 34px auto 0; color: var(--cream-dim); font-size: 1rem; line-height: 1.6; }
+.feature h3 { margin-top: 0; }

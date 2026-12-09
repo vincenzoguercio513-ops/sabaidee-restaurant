@@ -229,7 +229,7 @@ def price(p):
 
 
 def item_html(name, local, desc, p, tags):
-    local_html = f' <i lang="lo-Latn">· {escape(local)}</i>' if local else ""
+    local_html = f' <i lang="lo-Latn">({escape(local)})</i>' if local else ""
     tags_html = "".join(TAGS[t] for t in tags)
     desc_html = f'\n              <p class="menu-item__desc">{escape(desc)}</p>' if desc else ""
     search = escape(" ".join([name, local or "", desc] + [TAG_WORDS[t] for t in tags]).lower())
