@@ -299,10 +299,10 @@ def section_html(sec):
     photos = sec.get("photos", [])
     if photos:
         imgs = "\n".join(
-            f'          <figure class="arch"><img src="assets/img/{f}" alt="{escape(alt)}" width="600" height="800" loading="lazy"></figure>'
+            f'          <figure class="menu-ph"><img src="assets/img/{f}" alt="{escape(alt)}" width="600" height="800" loading="lazy"></figure>'
             for f, alt in photos
         )
-        quote = f'\n          <p class="menu-aside__quote script">{escape(sec["quote"])}</p>' if sec.get("quote") else ""
+        quote = f'\n          <p class="menu-aside__quote">{escape(sec["quote"])}</p>' if sec.get("quote") else ""
         body = f'''      <div class="menu-body">
         <div>
 {lists}
@@ -320,7 +320,6 @@ def section_html(sec):
 
     return f'''      <section class="menu-section" id="{sec["id"]}" aria-labelledby="t-{sec["id"]}" data-menu-section>
         <div class="menu-section__head">
-          <img class="fl" src="assets/img/frangipani.svg" alt="">
           <h2 class="menu-section__title" id="t-{sec["id"]}">{escape(sec["title"])}</h2>
         </div>{intro}
 {body}

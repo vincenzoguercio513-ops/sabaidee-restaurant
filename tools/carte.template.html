@@ -23,52 +23,36 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Lao:wght@500&display=swap&text=Sa%20BiDe%E0%BA%AA%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%8D%E0%BA%94%E0%BA%B5" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=12">
+  <link rel="stylesheet" href="assets/css/style.css?v=13">
   <script>document.documentElement.classList.remove('no-js');</script>
 </head>
-<body class="page-menu">
+<body class="page-menu ed">
   <a class="skip-link" href="#main">Aller au contenu</a>
 
-  <header class="site-header site-header--solid" id="top">
-    <div class="container">
-      <a class="brand" href="index.html" aria-label="Sa Bai Dee, cuisine du Laos, accueil">
-        <img src="assets/img/emblem.svg" alt="" width="46" height="46">
-        <span class="brand__txt"><span class="brand__name">Sa Bai Dee</span><span class="brand__sub">Cuisine du Laos</span></span>
-      </a>
-      <nav class="nav" aria-label="Navigation principale">
-        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Ouvrir le menu">
-          <svg aria-hidden="true"><use href="assets/img/icons.svg#i-menu"/></svg>
-        </button>
-        <div class="nav__panel" id="nav-panel">
-          <ul class="nav__list">
-            <li><a href="index.html#bienvenue">La maison</a></li>
-            <li><a href="carte.html" aria-current="page">La carte</a></li>
-            <li><a href="index.html#formules">Formules</a></li>
-            <li><a href="index.html#lieu">Le lieu</a></li>
-            <li><a href="index.html#infos">Infos</a></li>
-          </ul>
-          <div class="nav__actions">
-            <a class="btn btn--sm" href="tel:+33979661901"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Réserver</a>
-          </div>
-        </div>
-      </nav>
+  <header class="site-header ed-head is-solid" id="top">
+    <div class="ed-head__in">
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Ouvrir le menu">
+        <svg aria-hidden="true"><use href="assets/img/icons.svg#i-menu"/></svg>
+      </button>
+      <a class="ed-brand" href="index.html" aria-label="Sa Bai Dee, accueil">Sa Bai Dee</a>
+      <a class="ed-head__cta" href="tel:+33979661901">Réserver</a>
     </div>
+    <nav class="ed-menu" id="nav-panel" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="carte.html" aria-current="page">La carte</a></li>
+        <li><a href="index.html#formules">Formules</a></li>
+        <li><a href="index.html#infos">Nous trouver</a></li>
+      </ul>
+      <p class="mono">71 avenue Charles Rouxel, Pontault-Combault <a href="tel:+33979661901">09 79 66 19 01</a></p>
+    </nav>
   </header>
 
   <main id="main">
-    <section class="menu-cover" aria-labelledby="menu-title">
-      <img class="menu-cover__flower menu-cover__flower--l" src="assets/img/frangipani.svg" alt="">
-      <img class="menu-cover__flower menu-cover__flower--r" src="assets/img/frangipani.svg" alt="">
-      <img class="menu-cover__stupa" src="assets/img/stupa.svg" alt="">
-      <div class="container">
-        <img class="menu-cover__emblem" src="assets/img/emblem.svg" alt="" width="120" height="120">
-        <h1 id="menu-title"><span class="gold-text">Menu</span> <span class="menu-cover__h1sub">La carte du restaurant laotien Sa Bai Dee</span></h1>
-        <p class="menu-cover__hours">Ouvert du mardi au dimanche<span>12h – 14h30 et 19h – 22h30, fermé le lundi</span></p>
-        <div class="menu-cover__actions">
-          <a class="btn" href="tel:+33979661901"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Réserver une table</a>
-          <button class="btn btn--line" type="button" onclick="window.print()"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-printer"/></svg>Imprimer la carte</button>
-        </div>
-      </div>
+    <section class="ed-cover" aria-labelledby="menu-title">
+      <h1 id="menu-title"><span class="ed-cover__big">La carte</span><span class="mono ed-cover__sub">Restaurant laotien Sa Bai Dee, Pontault-Combault</span></h1>
+      <p class="ed-cover__hours">Du mardi au dimanche, 12h – 14h30 et 19h – 22h30. Fermé le lundi.</p>
+      <p class="ed-cover__actions"><a class="ed-link" href="tel:+33979661901">Réserver une table</a><button class="ed-link" type="button" onclick="window.print()">Imprimer la carte</button></p>
     </section>
 
     <nav class="menu-nav" aria-label="Catégories de la carte">
@@ -99,86 +83,41 @@
 
       <p class="menu-empty" id="menu-empty">Aucun plat ne correspond à votre recherche.</p>
 
-      <section class="menu-offers" aria-labelledby="formules-title">
-        <div class="menu-section__head">
-          <img class="fl" src="assets/img/frangipani.svg" alt="">
-          <h2 class="menu-section__title" id="formules-title">Formules</h2>
-        </div>
-        <div class="offers">
-          <article class="offer frame">
-            <img class="frame__c frame__c--tl" src="assets/img/corner.svg" alt="">
-            <img class="frame__c frame__c--br" src="assets/img/corner.svg" alt="">
-            <h3 class="offer__name">Menu midi</h3>
-            <p class="offer__price">16<small>€</small></p>
-            <p class="offer__formula">1 entrée + 1 plat</p>
-            <ul class="offer__list">
-              <li>Entrée : nems (2 pièces) ou gyoza (3 pièces)</li>
-              <li>Pad thaï au poulet</li>
-              <li>Nouilles sautées au poulet</li>
-              <li>Riz sauté au poulet</li>
-              <li>Riz et poulet pané frit</li>
-            </ul>
-            <p class="offer__note">Uniquement le midi, du mardi au vendredi.</p>
+      <section class="ed-sec ed-sec--line menu-offers2" aria-labelledby="formules-title">
+        <h2 class="mono ed-label" id="formules-title">Formules</h2>
+        <div class="menus">
+          <article class="menus__item">
+            <h3>Menu midi</h3>
+            <p class="mono menus__price">Entrée + plat, 16 €</p>
+            <p>Nems (2 pièces) ou gyoza (3 pièces), puis pad thaï au poulet, nouilles sautées au poulet, riz sauté au poulet ou riz et poulet pané frit.</p>
+            <p class="mono menus__note">Uniquement le midi, du mardi au vendredi</p>
           </article>
-          <article class="offer frame">
-            <img class="frame__c frame__c--tl" src="assets/img/corner.svg" alt="">
-            <img class="frame__c frame__c--br" src="assets/img/corner.svg" alt="">
-            <h3 class="offer__name">Menu enfant</h3>
-            <p class="offer__price">11<small>€</small></p>
-            <p class="offer__formula">1 plat + 1 boisson 33 cl + 1 glace</p>
-            <ul class="offer__list">
-              <li>Pad thaï au poulet</li>
-              <li>Nouilles sautées au poulet</li>
-              <li>Riz sauté au poulet</li>
-              <li>Riz et poulet pané frit</li>
-            </ul>
-            <p class="offer__note">Glace Floup, parfum au choix.</p>
+          <article class="menus__item">
+            <h3>Menu enfant</h3>
+            <p class="mono menus__price">Plat + boisson 33 cl + glace, 11 €</p>
+            <p>Pad thaï au poulet, nouilles sautées au poulet, riz sauté au poulet ou riz et poulet pané frit.</p>
+            <p class="mono menus__note">Glace Floup, parfum au choix</p>
           </article>
         </div>
       </section>
 
-      <section class="menu-foot frame" aria-labelledby="foot-title">
-        <img class="frame__c frame__c--tl" src="assets/img/corner.svg" alt="">
-        <img class="frame__c frame__c--tr" src="assets/img/corner.svg" alt="">
-        <img class="frame__c frame__c--bl" src="assets/img/corner.svg" alt="">
-        <img class="frame__c frame__c--br" src="assets/img/corner.svg" alt="">
-        <p class="script">Plus qu'un repas, un voyage culinaire</p>
-        <h2 id="foot-title">Une table pour ce soir ?</h2>
-        <p>Sur place, en terrasse ou à emporter. Appelez-nous, ou commandez en livraison sur Deliveroo.</p>
-        <div class="hero__actions">
-          <a class="btn" href="tel:+33979661901"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>09 79 66 19 01</a>
-          <a class="btn btn--line" href="https://deliveroo.fr/fr/menu/paris/pontault-combault/sabaidee-pontault-combault" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-bike"/></svg>Livraison Deliveroo</a>
-        </div>
-        <small>Carte de septembre 2026. Prix TTC en euros, service compris, susceptibles d'évoluer. Allergènes : renseignez-vous auprès de l'équipe.</small>
+      <section class="ed-sec ed-sec--line" aria-labelledby="foot-title">
+        <h2 class="mono ed-label" id="foot-title">Une table pour ce soir ?</h2>
+        <p class="ed-lead ed-narrow">Sur place, en terrasse ou à emporter. Appelez-nous, ou commandez en livraison.</p>
+        <p class="ed-cover__actions"><a class="ed-link" href="tel:+33979661901">09 79 66 19 01</a><a class="ed-link" href="https://deliveroo.fr/fr/menu/paris/pontault-combault/sabaidee-pontault-combault" target="_blank" rel="noopener">Livraison Deliveroo</a></p>
+        <p class="menu-note">Carte de septembre 2026. Prix TTC en euros, service compris, susceptibles d'évoluer. Allergènes : renseignez-vous auprès de l'équipe.</p>
       </section>
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="foot">
-        <div class="foot__brand">
-          <img src="assets/img/emblem.svg" alt="" width="56" height="56">
-          <div><p class="foot__name">Sa Bai Dee</p><p class="foot__sub">Cuisine du Laos à Pontault-Combault</p></div>
-        </div>
-        <div class="foot__col">
-          <p class="foot__label">Adresse</p>
-          <p>71 avenue Charles Rouxel<br>77340 Pontault-Combault</p>
-        </div>
-        <div class="foot__col">
-          <p class="foot__label">Horaires</p>
-          <p>Du mardi au dimanche<br>12h – 14h30 et 19h – 22h30</p>
-        </div>
-        <div class="foot__col">
-          <p class="foot__label">Contact</p>
-          <p><a href="tel:+33979661901">09 79 66 19 01</a><br><a href="https://www.instagram.com/sabai_dee77/" target="_blank" rel="noopener">Instagram @sabai_dee77</a></p>
-        </div>
-      </div>
-      <div class="site-footer__legal">
-        <span>© <span id="year">2026</span> Sa Bai Dee</span>
-        <span>Horaires et tarifs indicatifs, susceptibles d'évoluer.</span>
-      </div>
+  <footer class="ed-foot">
+    <div class="ed-foot__in">
+      <img class="ed-foot__mark" src="assets/img/emblem.svg" alt="" width="64" height="64">
+      <div><p class="mono ed-foot__h">Le restaurant</p><p>71 avenue Charles Rouxel<br>77340 Pontault-Combault</p></div>
+      <div><p class="mono ed-foot__h">Horaires</p><p>Du mardi au dimanche<br>12h – 14h30, 19h – 22h30</p></div>
+      <div><p class="mono ed-foot__h">Contact</p><p><a href="tel:+33979661901">09 79 66 19 01</a><br><a href="https://www.instagram.com/sabai_dee77/" target="_blank" rel="noopener">Instagram</a></p></div>
     </div>
+    <div class="ed-foot__legal mono"><span>© <span id="year">2026</span> Sa Bai Dee</span><a href="index.html">Accueil</a></div>
   </footer>
 
   <div class="mobile-bar" id="mobile-bar">
@@ -186,7 +125,7 @@
     <a class="btn btn--line" href="index.html#infos"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-pin"/></svg>Accès</a>
   </div>
 
-  <script src="assets/js/main.js?v=12" defer></script>
-  <script src="assets/js/carte.js?v=12" defer></script>
+  <script src="assets/js/main.js?v=13" defer></script>
+  <script src="assets/js/carte.js?v=13" defer></script>
 </body>
 </html>

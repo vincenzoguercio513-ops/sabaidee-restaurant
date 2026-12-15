@@ -952,3 +952,57 @@ h1, h2, h3, .sec__title, .hero__big { letter-spacing: 0; }
   .split__r { place-items: end center; padding: 0 0 8vh; }
   .split__title { top: 50%; }
 }
+
+/* ---------- Carte : style éditorial ---------- */
+.ed.page-menu { background: var(--ink); }
+.ed-cover { padding: calc(64px + clamp(72px, 10vw, 130px)) 20px clamp(56px, 7vw, 90px); text-align: center; }
+.ed-cover h1 { margin: 0; }
+.ed-cover__big { display: block; font: 400 clamp(3.4rem, 8vw, 6.5rem)/1 var(--f-display); color: var(--cream); }
+.ed-cover__sub { display: block; margin-top: 22px; color: var(--gold); }
+.ed-cover__hours { margin: 24px auto 0; color: var(--cream-dim); font-size: 1.0625rem; }
+.ed-cover__actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 36px; margin: 30px 0 0; }
+button.ed-link { background: none; border: 0; border-bottom: 1px solid var(--gold); padding: 0 0 2px; cursor: pointer; }
+
+.ed .menu-nav { top: 64px; background: rgba(18, 17, 16, .97); backdrop-filter: none; border-top: 1px solid rgba(244,236,220,.08); border-bottom: 1px solid rgba(244,236,220,.08); }
+.ed .menu-nav__list { justify-content: safe center; gap: 4px 26px; padding: 0 4px; }
+.ed .menu-nav__list a { display: inline-flex; align-items: center; min-height: 52px; padding: 0; border: 0; border-radius: 0; background: none; font: 400 .75rem/1 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--cream-dim); border-bottom: 1px solid transparent; }
+.ed .menu-nav__list a:hover { color: var(--cream); border-color: transparent; }
+.ed .menu-nav__list a.is-active { background: none; color: var(--gold-hi); border-bottom-color: var(--gold); }
+
+.ed .menu-tools { max-width: 900px; margin: 0 auto; grid-template-columns: minmax(0, 1fr) auto; padding-top: 48px; }
+.ed .search label { font: 400 .75rem/1 var(--f-mono); letter-spacing: .06em; color: var(--gold); }
+.ed .search input { border: 0; border-bottom: 1px solid rgba(244,236,220,.25); border-radius: 0; background: transparent; padding-left: 30px; font: 400 1.25rem/1.4 var(--f-display); color: var(--cream); box-shadow: none !important; }
+.ed .search input:focus { border-bottom-color: var(--gold); }
+.ed .search svg { left: 0; }
+.ed .tag { font: 400 .625rem/1 var(--f-mono); letter-spacing: .04em; border-radius: 0; padding: 3px 5px; vertical-align: 2px; margin-left: 8px; }
+
+.ed .menu-section { max-width: 1100px; margin: 0 auto; padding: clamp(64px, 8vw, 100px) 0 0; }
+.ed .menu-section__head { justify-content: center; border: 0; padding: 0; }
+.ed .menu-section__title { font: 400 clamp(2.2rem, 4vw, 3.2rem)/1.1 var(--f-display); letter-spacing: 0; text-transform: none; color: var(--cream); text-align: center; }
+.ed .menu-section__intro { margin: 14px auto 0; text-align: center; font-style: italic; }
+.ed .menu-body { grid-template-columns: minmax(0, 1fr) 280px; gap: clamp(32px, 5vw, 72px); margin-top: 40px; }
+.ed .menu-body--full { grid-template-columns: minmax(0, 1fr); max-width: 900px; margin-inline: auto; }
+.ed .menu-item__name { font: 400 1.3rem/1.3 var(--f-display); color: var(--cream); }
+.ed .menu-item__name i { font-style: italic; color: var(--cream-dim); font-size: .9em; }
+.ed .menu-item__dots { border-bottom: 1px solid rgba(244,236,220,.12); }
+.ed .menu-item__price { font: 400 .9375rem/1 var(--f-mono); color: var(--gold-hi); }
+.ed .menu-item__desc { color: var(--cream-dim); font-size: 1rem; }
+.ed .menu-group { font: 400 .8125rem/1 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--gold); }
+.menu-ph { margin: 0; aspect-ratio: 3 / 4; overflow: hidden; }
+.menu-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ed .menu-aside { display: grid; gap: 16px; position: sticky; top: 140px; }
+.ed .menu-aside__quote { font: italic 400 1.15rem/1.4 var(--f-display); color: var(--cream-dim); text-align: center; margin: 4px 0 0; }
+.menu-offers2 { margin-top: clamp(80px, 10vw, 130px); }
+.menu-note { max-width: 60ch; margin: 40px auto 0; font-size: .875rem; color: var(--cream-dim); }
+.ed .menu-empty { font: italic 400 1.3rem var(--f-display); }
+
+@media (max-width: 1000px) {
+  .ed .menu-body { grid-template-columns: 1fr; }
+  .ed .menu-aside { position: static; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+}
+@media (max-width: 720px) {
+  .ed .menu-nav__list { justify-content: flex-start; padding: 0 16px; }
+  .ed .menu-tools { grid-template-columns: 1fr; padding-inline: 4px; }
+  .ed .menu-item__name { font-size: 1.15rem; }
+}
+@media print { .ed-head, .ed-foot, .ed-cover__actions { display: none !important; } }

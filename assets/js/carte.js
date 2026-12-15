@@ -25,7 +25,7 @@
   /* Scroll-spy */
   var current = null;
   function spy() {
-    var offset = 76 + 70 + 24;
+    var offset = 64 + 52 + 24;
     var active = null;
     sections.forEach(function (s) {
       if (s.hidden) return;
