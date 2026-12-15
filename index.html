@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@700&family=Noto+Serif+Lao:wght@500&display=swap&text=Sa%20BiDe%E0%BA%AA%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%8D%E0%BA%94%E0%BA%B5" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
   <link rel="preload" as="image" href="assets/img/poisson-du-jardin.webp">
 
   <script type="application/ld+json">
@@ -194,211 +194,181 @@
       </div>
     </section>
 
-    <section class="story" id="bienvenue" aria-labelledby="welcome-title">
-      <p class="story__watermark" lang="lo" aria-hidden="true" data-drift="-0.25">ສະບາຍດີ ສະບາຍດີ</p>
-      <div class="container story__grid">
-        <div class="story__collage">
-          <figure class="story__main reveal-img" data-speed="-0.06">
-            <img src="assets/img/curry-rouge-poulet.webp" alt="Curry rouge au poulet servi avec son panier de riz gluant en bambou" width="750" height="1000" loading="lazy">
-          </figure>
-          <figure class="story__second reveal-img" data-speed="0.14" style="--delay:.25s">
-            <img src="assets/img/facade-71.webp" alt="La façade du 71 avenue Charles Rouxel, enseigne allumée le soir" width="1600" height="1200" loading="lazy">
-          </figure>
-        </div>
-
-        <div class="story__text">
-          <h2 class="story__title reveal" id="welcome-title">Une cuisine traditionnelle, préparée avec passion</h2>
-          <p class="lede reveal">
-            Chez Sa Bai Dee, on cuisine le Laos comme à la maison : laab de bœuf au riz grillé, saucisse lao,
-            salade de papaye pilée, tigre qui pleure et riz gluant servi dans son panier en bambou.
-            Les classiques thaïlandais complètent la carte, et tout est préparé à la commande.
-          </p>
-          <p class="lede reveal">Le midi, il y a une formule à 16 €, un menu enfant et des plats végétariens. Le soir, on partage les grands plateaux.</p>
-          <blockquote class="story__quote reveal">
+    <section class="sec" id="bienvenue" aria-labelledby="welcome-title">
+      <div class="container about">
+        <figure class="about__ph reveal">
+          <img src="assets/img/curry-rouge-poulet.webp" alt="Curry rouge au poulet servi avec son panier de riz gluant en bambou" width="750" height="1000" loading="lazy">
+        </figure>
+        <div class="about__text">
+          <h2 class="sec__title reveal" id="welcome-title">Une cuisine traditionnelle, préparée avec passion</h2>
+          <p class="sec__p reveal">Chez Sa Bai Dee, on cuisine le Laos comme à la maison : laab de bœuf au riz grillé, saucisse lao, salade de papaye pilée, tigre qui pleure et riz gluant servi dans son panier en bambou. Les classiques thaïlandais complètent la carte, et tout est préparé à la commande.</p>
+          <p class="sec__p reveal">Le midi, il y a une formule à 16 €, un menu enfant et des plats végétariens. Le soir, on partage les grands plateaux.</p>
+          <div class="about__word reveal">
             <span lang="lo">ສະບາຍດີ</span>
-            <p><b>Sa-baï-dii</b> : le « bonjour » lao, qui veut dire « bien-être ». C'est ce qu'on vous souhaite à table.</p>
-          </blockquote>
+            <p><b>Sa-baï-dii</b>, le « bonjour » lao, veut dire « bien-être ». C'est ce qu'on vous souhaite à table.</p>
+          </div>
         </div>
-      </div>
-
-    </section>
-
-    <section class="signature" id="incontournables" aria-labelledby="best-title">
-      <div class="container signature__head">
-        <div>
-          <h2 class="story__title reveal" id="best-title">Les plats qu'on vient chercher de loin</h2>
-        </div>
-        <div class="signature__nav reveal">
-          <button class="btn-icon" type="button" data-rail="prev" aria-label="Plats précédents"><svg aria-hidden="true" style="transform:scaleX(-1)"><use href="assets/img/icons.svg#i-arrow"/></svg></button>
-          <button class="btn-icon" type="button" data-rail="next" aria-label="Plats suivants"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></button>
-        </div>
-      </div>
-
-      <ul class="rail" id="rail" tabindex="0" aria-label="Plats signature, faire défiler horizontalement">
-        <li class="dish-card reveal">
-          <figure><img src="assets/img/tigre-qui-pleure.webp" alt="Tigre qui pleure : entrecôte grillée tranchée et sauce tamarin" width="544" height="532" loading="lazy"></figure>
-          <span class="dish-card__price">25 €</span>
-          <h3>Tigre qui pleure</h3>
-          <p class="dish-card__local">Entrecôte grillée, sauce tamarin</p>
-          <p>Bol de riz, entrecôte, sauce tamarin, sauce piment maison.</p>
-        </li>
-        <li class="dish-card reveal" style="--delay:.12s">
-          <figure><img src="assets/img/plateau-papaye.webp" alt="Plateau salade de papaye à partager" width="562" height="1000" loading="lazy"></figure>
-          <span class="dish-card__price">35 €</span>
-          <h3>Plateau papaye</h3>
-          <p class="dish-card__local">Tam mak houng à partager</p>
-          <p>Papaye verte, pad thaï, saucisse lao, bœuf séché, poulet frit, couenne croustillante.</p>
-        </li>
-        <li class="dish-card reveal" style="--delay:.24s">
-          <figure><img src="assets/img/poisson-du-jardin.webp" alt="Poisson du jardin : filet de bar frit à la citronnelle" width="750" height="1000" loading="lazy"></figure>
-          <span class="dish-card__price">20 €</span>
-          <h3>Poisson du jardin</h3>
-          <p class="dish-card__local">Filet de bar frit</p>
-          <p>Citronnelle, ciboulette, noix de cajou, sauce du jardin.</p>
-        </li>
-        <li class="dish-card reveal" style="--delay:.36s">
-          <figure><img src="assets/img/loc-lac.webp" alt="Loc lac laotien avec œuf au plat" width="750" height="1000" loading="lazy"></figure>
-          <span class="dish-card__price">15 €</span>
-          <h3>Loc lac laotien</h3>
-          <p class="dish-card__local">Bœuf sauté, riz blanc</p>
-          <p>Bœuf, œuf, tomate, oignons. Aussi au riz rouge (18 €).</p>
-        </li>
-        <li class="dish-card">
-          <figure><img src="assets/img/tom-yam-koung.webp" alt="Soupe tom yam koung aux crevettes" width="750" height="1000" loading="lazy"></figure>
-          <span class="dish-card__price">13 €</span>
-          <h3>Tom yam koung</h3>
-          <p class="dish-card__local">Soupe aux crevettes</p>
-          <p>Tamarin, crevettes, lait de coco, champignons lao.</p>
-        </li>
-        <li class="dish-card">
-          <figure><img src="assets/img/curry-rouge-poulet.webp" alt="Curry rouge au poulet et riz gluant" width="750" height="1000" loading="lazy"></figure>
-          <span class="dish-card__price">15 €</span>
-          <h3>Curry rouge</h3>
-          <p class="dish-card__local">Au poulet, bol de riz</p>
-          <p>Lait de coco, aubergine thaï, haricots verts, bambou, basilic.</p>
-        </li>
-        <li class="dish-card">
-          <figure><img src="assets/img/bo-bun.webp" alt="Bo bun au bœuf, herbes fraîches et nems" width="750" height="1000" loading="lazy"></figure>
-          <span class="dish-card__price">dès 13 €</span>
-          <h3>Bo bun</h3>
-          <p class="dish-card__local">Vermicelles & herbes</p>
-          <p>Citronnelle, menthe, concombre, carottes saumurées, cacahuètes.</p>
-        </li>
-        <li class="dish-card">
-          <figure><img src="assets/img/mangue-riz-gluant.webp" alt="Riz gluant à la mangue" width="1000" height="750" loading="lazy"></figure>
-          <span class="dish-card__price">9 €</span>
-          <h3>Riz gluant à la mangue</h3>
-          <p class="dish-card__local">Khao niao mamuang</p>
-          <p>Mangue fraîche, riz gluant au lait de coco.</p>
-        </li>
-      </ul>
-
-      <div class="container signature__foot reveal">
-        <p>À la carte aussi : <b>laab seen</b> (13 €), <b>plateau Ping Kai</b> (22 €), <b>nem tha deua</b> (13 €) et <b>mok pa bar</b> (12 €).</p>
-        <a class="btn btn--line" href="carte.html">Toute la carte<svg aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
       </div>
     </section>
 
-    <section class="section" id="formules" aria-labelledby="offers-title">
+    <section class="sec sec--alt" id="incontournables" aria-labelledby="best-title">
       <div class="container">
-        <div class="center">
-          <h2 class="title reveal" id="offers-title">Le midi, et pour les petits</h2>
+        <div class="sec__head">
+          <h2 class="sec__title reveal" id="best-title">Les plats qu'on vient chercher de loin</h2>
+          <a class="btn btn--line reveal" href="carte.html">Toute la carte<svg aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
         </div>
-        <div class="offers">
-          <article class="offer frame reveal">
-            <img class="frame__c frame__c--tl" src="assets/img/corner.svg" alt="">
-            <img class="frame__c frame__c--br" src="assets/img/corner.svg" alt="">
-            <h3 class="offer__name">Menu midi</h3>
-            <p class="offer__price">16<small>€</small></p>
-            <p class="offer__formula">Entrée + plat</p>
-            <ul class="offer__list">
+        <ul class="dishes">
+          <li class="dish reveal" style="--delay:0.00s">
+            <figure class="dish__ph"><img src="assets/img/tigre-qui-pleure.webp" alt="Tigre qui pleure : entrecôte grillée tranchée et sauce tamarin" width="544" height="532" loading="lazy"></figure>
+            <div class="dish__body">
+              <h3 class="dish__name"><span>Tigre qui pleure</span><span class="dish__price">25 €</span></h3>
+              <p>Entrecôte grillée, sauce tamarin et piment maison, bol de riz.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--delay:0.08s">
+            <figure class="dish__ph"><img src="assets/img/plateau-papaye.webp" alt="Plateau salade de papaye à partager" width="562" height="1000" loading="lazy"></figure>
+            <div class="dish__body">
+              <h3 class="dish__name"><span>Plateau papaye</span><span class="dish__price">35 €</span></h3>
+              <p>Tam mak houng, pad thaï, saucisse lao, bœuf séché, poulet frit.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--delay:0.16s">
+            <figure class="dish__ph"><img src="assets/img/poisson-du-jardin.webp" alt="Poisson du jardin : filet de bar frit à la citronnelle" width="750" height="1000" loading="lazy"></figure>
+            <div class="dish__body">
+              <h3 class="dish__name"><span>Poisson du jardin</span><span class="dish__price">20 €</span></h3>
+              <p>Filet de bar frit, citronnelle, ciboulette, noix de cajou.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--delay:0.24s">
+            <figure class="dish__ph"><img src="assets/img/loc-lac.webp" alt="Loc lac laotien avec œuf au plat" width="750" height="1000" loading="lazy"></figure>
+            <div class="dish__body">
+              <h3 class="dish__name"><span>Loc lac laotien</span><span class="dish__price">15 €</span></h3>
+              <p>Bœuf sauté, œuf, tomate, oignons, riz blanc ou rouge.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--delay:0.00s">
+            <figure class="dish__ph"><img src="assets/img/tom-yam-koung.webp" alt="Soupe tom yam koung aux crevettes" width="750" height="1000" loading="lazy"></figure>
+            <div class="dish__body">
+              <h3 class="dish__name"><span>Tom yam koung</span><span class="dish__price">13 €</span></h3>
+              <p>Soupe aux crevettes, tamarin, lait de coco, champignons.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--delay:0.08s">
+            <figure class="dish__ph"><img src="assets/img/curry-rouge-poulet.webp" alt="Curry rouge au poulet et riz gluant" width="750" height="1000" loading="lazy"></figure>
+            <div class="dish__body">
+              <h3 class="dish__name"><span>Curry rouge</span><span class="dish__price">15 €</span></h3>
+              <p>Poulet, lait de coco, aubergine thaï, bambou, basilic.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--delay:0.16s">
+            <figure class="dish__ph"><img src="assets/img/bo-bun.webp" alt="Bo bun au bœuf, herbes fraîches et nems" width="750" height="1000" loading="lazy"></figure>
+            <div class="dish__body">
+              <h3 class="dish__name"><span>Bo bun</span><span class="dish__price">dès 13 €</span></h3>
+              <p>Vermicelles, citronnelle, menthe, concombre, cacahuètes.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--delay:0.24s">
+            <figure class="dish__ph"><img src="assets/img/mangue-riz-gluant.webp" alt="Riz gluant à la mangue" width="1000" height="750" loading="lazy"></figure>
+            <div class="dish__body">
+              <h3 class="dish__name"><span>Riz gluant à la mangue</span><span class="dish__price">9 €</span></h3>
+              <p>Mangue fraîche, riz gluant au lait de coco.</p>
+            </div>
+          </li>
+        </ul>
+        <p class="sec__foot reveal">À la carte aussi : <b>laab seen</b> (13 €), <b>plateau Ping Kai</b> (22 €), <b>nem tha deua</b> (13 €) et <b>mok pa bar</b> (12 €).</p>
+      </div>
+    </section>
+
+    <section class="sec" id="formules" aria-labelledby="offers-title">
+      <div class="container">
+        <div class="sec__head">
+          <h2 class="sec__title reveal" id="offers-title">Le midi, et pour les petits</h2>
+        </div>
+        <div class="plans">
+          <article class="plan reveal">
+            <div class="plan__top"><h3>Menu midi</h3><p class="plan__price">16 €</p></div>
+            <p class="plan__formula">Entrée + plat</p>
+            <ul class="plan__list">
               <li>Nems (2 pièces) ou gyoza (3 pièces)</li>
               <li>Pad thaï au poulet</li>
               <li>Nouilles sautées au poulet</li>
               <li>Riz sauté au poulet</li>
               <li>Riz et poulet pané frit</li>
             </ul>
-            <p class="offer__note">Uniquement le midi, du mardi au vendredi.</p>
+            <p class="plan__note">Uniquement le midi, du mardi au vendredi.</p>
           </article>
-          <article class="offer frame reveal" data-d="1">
-            <img class="frame__c frame__c--tl" src="assets/img/corner.svg" alt="">
-            <img class="frame__c frame__c--br" src="assets/img/corner.svg" alt="">
-            <h3 class="offer__name">Menu enfant</h3>
-            <p class="offer__price">11<small>€</small></p>
-            <p class="offer__formula">Plat + boisson 33 cl + glace</p>
-            <ul class="offer__list">
+          <article class="plan reveal" style="--delay:.1s">
+            <div class="plan__top"><h3>Menu enfant</h3><p class="plan__price">11 €</p></div>
+            <p class="plan__formula">Plat + boisson 33 cl + glace</p>
+            <ul class="plan__list">
               <li>Pad thaï au poulet</li>
               <li>Nouilles sautées au poulet</li>
               <li>Riz sauté au poulet</li>
               <li>Riz et poulet pané frit</li>
             </ul>
-            <p class="offer__note">Glace Floup, parfum au choix.</p>
+            <p class="plan__note">Glace Floup, parfum au choix.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="menu-call" aria-labelledby="menu-call-title">
-      <div class="menu-call__bg" data-speed="0.3"><img src="assets/img/curry-bobun.webp" alt="" width="1000" height="750" loading="lazy"></div>
-      <img class="menu-call__flower menu-call__flower--l" src="assets/img/frangipani.svg" alt="" data-speed="-0.3" data-spin="25">
-      <img class="menu-call__flower menu-call__flower--r" src="assets/img/frangipani.svg" alt="" data-speed="0.25" data-spin="-20">
-      <div class="container">
-        <img class="menu-call__emblem reveal-zoom" src="assets/img/emblem.svg" alt="" width="96" height="96">
-        <h2 class="menu-call__title gold-text split" id="menu-call-title" data-split data-split-scroll>Menu</h2>
-        <p class="reveal">Plus de 80 plats et boissons, des nems aux currys massaman, du khao phad à l'ananas au café nom yen glacé.</p>
-        <ul class="menu-call__cats" aria-label="Rubriques de la carte">
-          <li class="reveal" style="--delay:0s">Entrées</li><li class="reveal" style="--delay:.08s">Salades</li><li class="reveal" style="--delay:.16s">Apéritifs</li><li class="reveal" style="--delay:.24s">Pad thaï</li><li class="reveal" style="--delay:.32s">Bo bun</li><li class="reveal" style="--delay:.4s">Spécialités</li><li class="reveal" style="--delay:.48s">Currys</li><li class="reveal" style="--delay:.56s">Desserts</li>
-        </ul>
-        <a class="btn reveal" href="carte.html" style="--delay:.3s">
-          <svg aria-hidden="true"><use href="assets/img/icons.svg#i-book"/></svg>
-          Ouvrir la carte
-        </a>
+    <section class="sec sec--alt" aria-labelledby="menu-call-title">
+      <div class="container carte-call">
+        <figure class="carte-call__ph reveal">
+          <img src="assets/img/curry-bobun.webp" alt="Curry et bo bun servis sur la table" width="1000" height="750" loading="lazy">
+        </figure>
+        <div class="carte-call__text">
+          <h2 class="sec__title reveal" id="menu-call-title">La carte</h2>
+          <p class="sec__p reveal">Plus de 80 plats et boissons, des nems aux currys massaman, du khao phad à l'ananas au café nom yen glacé.</p>
+          <ul class="cats reveal" aria-label="Rubriques de la carte">
+            <li>Entrées</li><li>Salades</li><li>Apéritifs</li><li>Pad thaï</li><li>Bo bun</li><li>Spécialités</li><li>Currys</li><li>Desserts</li>
+          </ul>
+          <a class="btn reveal" href="carte.html"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-book"/></svg>Ouvrir la carte</a>
+        </div>
       </div>
     </section>
 
-    <section class="section section--alt" id="lieu" aria-labelledby="house-title">
-      <div class="container house__grid">
-        <div class="house__media reveal">
-          <div class="frame">
-            <img class="frame__c frame__c--tl" src="assets/img/corner.svg" alt="">
-            <img class="frame__c frame__c--br" src="assets/img/corner.svg" alt="">
-            <img src="assets/img/salle-71.webp" alt="Salle du restaurant au 71 avenue Charles Rouxel" width="640" height="640" loading="lazy">
-          </div>
-          <div class="house__inset"><img src="assets/img/terrasse.webp" alt="La terrasse avec parasols, salons de jardin et pelouse" width="361" height="640" loading="lazy"></div>
-        </div>
-        <div class="house__copy">
-          <h2 class="title reveal" id="house-title">Notre nouvelle maison</h2>
-          <p class="lede reveal">Bois sculpté, pierre noire, lumières douces et une terrasse fleurie à l'arrière : on y vient pour un déjeuner rapide, un dîner en famille ou une grande tablée.</p>
-          <ul class="features reveal">
-            <li class="feature"><h3>Terrasse</h3><p>Au calme, avec parasols, dès les beaux jours.</p></li>
-            <li class="feature"><h3>Soirées match</h3><p>Les grands matchs diffusés en direct.</p></li>
-            <li class="feature"><h3>Anniversaires</h3><p>Groupes et fêtes : appelez-nous pour organiser.</p></li>
-            <li class="feature"><h3>À emporter</h3><p>Commande par téléphone ou en livraison.</p></li>
+    <section class="sec" id="lieu" aria-labelledby="house-title">
+      <div class="container place">
+        <div class="place__text">
+          <h2 class="sec__title reveal" id="house-title">Notre nouvelle maison</h2>
+          <p class="sec__p reveal">Bois sculpté, pierre noire, lumières douces et une terrasse fleurie à l'arrière : on y vient pour un déjeuner rapide, un dîner en famille ou une grande tablée.</p>
+          <ul class="place__list reveal">
+            <li><h3>Terrasse</h3><p>Au calme, avec parasols, dès les beaux jours.</p></li>
+            <li><h3>Soirées match</h3><p>Les grands matchs diffusés en direct.</p></li>
+            <li><h3>Anniversaires</h3><p>Groupes et fêtes : appelez-nous pour organiser.</p></li>
+            <li><h3>À emporter</h3><p>Commande par téléphone ou en livraison.</p></li>
           </ul>
         </div>
+        <div class="place__media">
+          <figure class="reveal"><img src="assets/img/facade-71.webp" alt="La façade du 71 avenue Charles Rouxel, enseigne allumée le soir" width="1600" height="1200" loading="lazy"></figure>
+          <figure class="reveal" style="--delay:.1s"><img src="assets/img/terrasse.webp" alt="La terrasse avec parasols, salons de jardin et pelouse" width="361" height="640" loading="lazy"></figure>
+        </div>
       </div>
     </section>
 
-    <section class="section reviews weave-dim" aria-labelledby="reviews-title">
-      <div class="container">
-        <h2 class="title reveal" id="reviews-title">Ils en parlent</h2>
-        <div class="score reveal">
-          <span class="score__num">4,9</span>
-          <a class="score__meta" href="https://www.google.com/maps/search/?api=1&amp;query=Sabaidee+Restaurant+Pontault-Combault" target="_blank" rel="noopener">414 avis sur Google</a>
+    <section class="sec sec--alt" aria-labelledby="reviews-title">
+      <div class="container rating">
+        <div class="rating__score reveal">
+          <h2 class="sec__title" id="reviews-title">Ils en parlent</h2>
+          <p class="rating__num">4,9<small>sur 5</small></p>
+          <a class="rating__link" href="https://www.google.com/maps/search/?api=1&amp;query=Sabaidee+Restaurant+Pontault-Combault" target="_blank" rel="noopener">414 avis sur Google</a>
         </div>
-        <blockquote class="quote reveal">J'ai retrouvé les saveurs de notre cuisine… le riz gluant et la bière lao comme au bled.</blockquote>
-        <p class="quote-src reveal">Une cliente laotienne, sur Google</p>
-        <p class="themes reveal">Dans les avis, il revient surtout des plats très goûtus, un personnel adorable, une déco soignée et des portions généreuses.</p>
+        <div class="rating__text">
+          <blockquote class="rating__quote reveal">« J'ai retrouvé les saveurs de notre cuisine… le riz gluant et la bière lao comme au bled. »</blockquote>
+          <p class="rating__src reveal">Une cliente laotienne, sur Google</p>
+          <p class="sec__p reveal">Dans les avis, il revient surtout des plats très goûtus, un personnel adorable, une déco soignée et des portions généreuses.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section section--alt" id="infos" aria-labelledby="info-title">
+    <section class="sec" id="infos" aria-labelledby="info-title">
       <div class="container">
-        <div class="center">
-          <h2 class="title reveal" id="info-title">À très bientôt</h2>
+        <div class="sec__head">
+          <h2 class="sec__title reveal" id="info-title">À très bientôt</h2>
         </div>
 
-        <div class="info__grid reveal">
+        <div class="info__grid">
           <div class="info__cell">
             <h3><svg aria-hidden="true"><use href="assets/img/icons.svg#i-clock"/></svg>Horaires</h3>
             <p class="status" id="open-status" aria-live="polite">Horaires</p>
@@ -443,24 +413,27 @@
   </main>
 
   <footer class="site-footer">
-    <img class="site-footer__flower site-footer__flower--l" src="assets/img/frangipani.svg" alt="">
-    <img class="site-footer__flower site-footer__flower--r" src="assets/img/frangipani.svg" alt="">
     <div class="container">
-      <img class="site-footer__emblem" src="assets/img/emblem.svg" alt="" width="92" height="92">
-      <p class="site-footer__name">Sa Bai Dee</p>
-      <p class="site-footer__sub">Cuisine du Laos</p>
-      <ul class="site-footer__nav">
-        <li><a href="carte.html">La carte</a></li>
-        <li><a href="#formules">Formules</a></li>
-        <li><a href="#lieu">Le lieu</a></li>
-        <li><a href="#infos">Horaires &amp; accès</a></li>
-      </ul>
-      <div class="site-footer__social">
-        <a class="btn-icon" href="https://www.instagram.com/sabai_dee77/" target="_blank" rel="noopener" aria-label="Instagram de Sa Bai Dee"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-instagram"/></svg></a>
-        <a class="btn-icon" href="tel:+33979661901" aria-label="Appeler le restaurant"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg></a>
+      <div class="foot">
+        <div class="foot__brand">
+          <img src="assets/img/emblem.svg" alt="" width="56" height="56">
+          <div><p class="foot__name">Sa Bai Dee</p><p class="foot__sub">Cuisine du Laos à Pontault-Combault</p></div>
+        </div>
+        <div class="foot__col">
+          <p class="foot__label">Adresse</p>
+          <p>71 avenue Charles Rouxel<br>77340 Pontault-Combault</p>
+        </div>
+        <div class="foot__col">
+          <p class="foot__label">Horaires</p>
+          <p>Du mardi au dimanche<br>12h – 14h30 et 19h – 22h30</p>
+        </div>
+        <div class="foot__col">
+          <p class="foot__label">Contact</p>
+          <p><a href="tel:+33979661901">09 79 66 19 01</a><br><a href="https://www.instagram.com/sabai_dee77/" target="_blank" rel="noopener">Instagram @sabai_dee77</a></p>
+        </div>
       </div>
       <div class="site-footer__legal">
-        <span>© <span id="year">2026</span> Sa Bai Dee, 71 av. Charles Rouxel, 77340 Pontault-Combault</span>
+        <span>© <span id="year">2026</span> Sa Bai Dee</span>
         <span>Horaires et tarifs indicatifs, susceptibles d'évoluer.</span>
       </div>
     </div>
@@ -472,6 +445,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
-  <script src="assets/js/main.js?v=7" defer></script>
+  <script src="assets/js/main.js?v=9" defer></script>
 </body>
 </html>
