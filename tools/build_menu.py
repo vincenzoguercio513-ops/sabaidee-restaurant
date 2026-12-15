@@ -9,6 +9,7 @@ Chaque plat : (nom, nom lao/thaï ou None, description, prix, étiquettes)
   - étiquettes : "lao" (recette traditionnelle laotienne), "veg" (végétarien)
 Une catégorie peut avoir des photos (colonne de droite) et une citation.
 """
+import json
 from html import escape
 from pathlib import Path
 
@@ -218,6 +219,43 @@ TAGS = {
 TAG_WORDS = {"lao": "lao laotien", "veg": "vegetarien vege veggie"}
 
 
+BASE = "https://sabaidee-restaurant.onrender.com"
+
+
+def menu_jsonld():
+    """Balisage Schema.org Menu (carte, rubriques, plats, prix)."""
+    def items_of(sec):
+        if sec.get("groups"):
+            return [it for _, items in sec["groups"] for it in items]
+        return sec["items"]
+
+    sections = []
+    for sec in MENU:
+        items = []
+        for name, local, desc, p, tags in items_of(sec):
+            item = {"@type": "MenuItem", "name": name + (f" ({local})" if local else "")}
+            if desc:
+                item["description"] = desc
+            if isinstance(p, (int, float)):
+                item["offers"] = {"@type": "Offer", "price": f"{p:.2f}", "priceCurrency": "EUR"}
+            if "veg" in tags:
+                item["suitableForDiet"] = "https://schema.org/VegetarianDiet"
+            items.append(item)
+        sections.append({"@type": "MenuSection", "name": sec["title"], "hasMenuItem": items})
+    data = {
+        "@context": "https://schema.org",
+        "@type": "Menu",
+        "@id": BASE + "/carte.html#menu",
+        "name": "La carte de Sa Bai Dee",
+        "inLanguage": "fr",
+        "url": BASE + "/carte.html",
+        "hasMenuSection": sections,
+        "mainEntityOfPage": BASE + "/carte.html",
+        "about": {"@type": "Restaurant", "@id": BASE + "/#restaurant", "name": "Sa Bai Dee"},
+    }
+    return '  <script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=1) + "\n  </script>"
+
+
 def price(p):
     if p is None:
         return '<span class="menu-item__price">Prix au restaurant</span>'
@@ -301,7 +339,7 @@ def main():
     )
     sections = "\n\n".join(section_html(s) for s in MENU)
     tpl = (ROOT / "tools" / "carte.template.html").read_text(encoding="utf-8")
-    out = tpl.replace("{{MENU_NAV}}", nav).replace("{{MENU_SECTIONS}}", sections)
+    out = tpl.replace("{{MENU_NAV}}", nav).replace("{{MENU_SECTIONS}}", sections).replace("{{MENU_JSONLD}}", menu_jsonld())
     (ROOT / "carte.html").write_text(out, encoding="utf-8")
     count = sum(count_items(s) for s in MENU)
     print(f"carte.html généré : {len(MENU)} catégories, {count} plats et boissons")
