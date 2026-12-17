@@ -168,6 +168,39 @@
     }
   }
 
+  /* Plan Google Maps : chargé seulement après accord (cookies tiers) */
+  var map = document.getElementById('map');
+  if (map) {
+    var KEY = 'sbd-maps-ok';
+    var gate = map.innerHTML;
+    var revoke = document.getElementById('map-revoke');
+    var store = function (v) { try { v ? localStorage.setItem(KEY, '1') : localStorage.removeItem(KEY); } catch (e) {} };
+    var agreed = function () { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } };
+    var showMap = function () {
+      map.innerHTML = '';
+      var f = document.createElement('iframe');
+      f.title = 'Plan : Sa Bai Dee, 71 avenue Charles Rouxel, Pontault-Combault';
+      f.loading = 'lazy';
+      f.referrerPolicy = 'no-referrer-when-downgrade';
+      f.src = map.getAttribute('data-src');
+      map.appendChild(f);
+      map.classList.add('is-on');
+      if (revoke) revoke.hidden = false;
+    };
+    var bindGate = function () {
+      var btn = document.getElementById('map-accept');
+      if (btn) btn.addEventListener('click', function () { store(true); showMap(); });
+    };
+    if (agreed()) showMap(); else bindGate();
+    if (revoke) revoke.querySelector('button').addEventListener('click', function () {
+      store(false);
+      map.innerHTML = gate;
+      map.classList.remove('is-on');
+      revoke.hidden = true;
+      bindGate();
+    });
+  }
+
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 })();
