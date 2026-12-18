@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Sa Bai Dee : panier à riz gluant">
+  <defs><clipPath id="b"><path d="M13 19h22l-3.4 18.5H16.4Z"/></clipPath></defs>
+  <circle cx="24" cy="24" r="24" fill="#8A210E"/>
+  <g transform="translate(24 24.6) scale(.74) translate(-24 -24)" fill="#F2DA9E">
+    <path d="M24 4.5c.9 0 1.6.7 1.6 1.6v1.2c5 .7 8.7 3.6 9.8 8.2H12.6c1.1-4.6 4.8-7.5 9.8-8.2V6.1c0-.9.7-1.6 1.6-1.6Z"/>
+    <rect x="11.5" y="15.6" width="25" height="3.4" rx="1.2"/>
+    <path d="M13 19h22l-3.4 18.5H16.4Z" fill="none" stroke="#F2DA9E" stroke-width="2" stroke-linejoin="round"/>
+    <g clip-path="url(#b)" stroke="#F2DA9E" stroke-width="1.6" fill="none">
+      <path d="M4 22l18 18M10 18l20 20M16 16l22 22M22 16l20 20M-2 24l14 14"/>
+      <path d="M44 22L26 40M38 18L18 38M32 16L10 38M26 16L4 38M50 24L36 38"/>
+    </g>
+    <path d="M17 37.5h14l1.8 5.5H15.2Z"/>
+  </g>
+</svg>

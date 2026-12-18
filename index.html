@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="fr" class="no-js">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Restaurant laotien à Pontault-Combault | Sa Bai Dee</title>
   <meta name="description" content="Sa Bai Dee, restaurant laotien au 71 av. Charles Rouxel à Pontault-Combault : laab, tigre qui pleure, riz gluant. Terrasse, à emporter. Mardi au dimanche.">
   <link rel="canonical" href="https://sabaidee-restaurant.onrender.com/">
-  <meta name="theme-color" content="#0b0908">
+  <meta name="theme-color" content="#8a210e">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="restaurant.restaurant">
   <meta property="og:site_name" content="Sa Bai Dee">
@@ -20,10 +20,11 @@
   <meta property="og:locale" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="preload" href="assets/fonts/eb-garamond-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/fonts.css?v=16">
-  <link rel="stylesheet" href="assets/css/style.css?v=16">
-  <link rel="preload" as="image" href="assets/img/facade-71.webp">
+  <link rel="preload" href="assets/fonts/zilla-slab-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/karla-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css?v=20">
+  <link rel="stylesheet" href="assets/css/site.css?v=20">
+  <link rel="preload" as="image" href="assets/img/tigre-qui-pleure.webp">
 
   <script type="application/ld+json">
 {
@@ -122,199 +123,280 @@
   ]
 }
   </script>
-  <script>document.documentElement.classList.remove('no-js');</script>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="ed">
+<body>
   <a class="skip-link" href="#main">Aller au contenu</a>
 
-  <header class="site-header ed-head" id="top">
-    <div class="ed-head__in">
+  <header class="head site-header" id="top">
+    <div class="wrap head__in">
+      <a class="brand" href="#top" aria-label="Sa Bai Dee, retour en haut">
+        <img src="assets/img/mark.svg" alt="" width="44" height="44">
+        <span><span class="brand__name">Sa Bai Dee</span><span class="brand__sub">Cuisine Laos</span></span>
+      </a>
+      <nav class="nav" id="nav-panel" aria-label="Navigation principale">
+        <ul>
+          <li><a href="carte.html">La carte</a></li>
+          <li><a href="#bienvenue">La maison</a></li>
+          <li><a href="#formules">Formules</a></li>
+          <li><a href="#lieu">Le lieu</a></li>
+          <li><a href="#infos">Infos</a></li>
+        </ul>
+        <div class="nav__foot">
+          <p>71 avenue Charles Rouxel, Pontault-Combault<br>Du mardi au dimanche, midi et soir</p>
+          <a class="btn" href="tel:+33979661901"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>09 79 66 19 01</a>
+        </div>
+      </nav>
+      <a class="btn head__cta" href="tel:+33979661901"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Réserver</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Ouvrir le menu">
         <svg aria-hidden="true"><use href="assets/img/icons.svg#i-menu"/></svg>
       </button>
-      <a class="ed-brand" href="#top" aria-label="Sa Bai Dee, accueil">Sa Bai Dee</a>
-      <a class="ed-head__cta" href="tel:+33979661901">Réserver</a>
     </div>
-    <nav class="ed-menu" id="nav-panel" aria-label="Navigation principale">
-      <ul>
-        <li><a href="carte.html">La carte</a></li>
-        <li><a href="#bienvenue">La maison</a></li>
-        <li><a href="#incontournables">Incontournables</a></li>
-        <li><a href="#formules">Formules</a></li>
-        <li><a href="#infos">Nous trouver</a></li>
-      </ul>
-      <p class="mono">71 avenue Charles Rouxel, Pontault-Combault <a href="tel:+33979661901">09 79 66 19 01</a></p>
-    </nav>
   </header>
 
   <main id="main">
-    <section class="split" aria-labelledby="hero-title">
-      <div class="split__l">
-        <img src="assets/img/facade-71.webp" alt="La façade du restaurant Sa Bai Dee le soir, enseigne allumée" width="1600" height="1200" fetchpriority="high">
-      </div>
-      <div class="split__r">
-        <img src="assets/img/tigre-qui-pleure.webp" alt="Tigre qui pleure, entrecôte grillée tranchée et sauce tamarin" width="544" height="532">
-      </div>
-      <h1 class="split__title intro" id="hero-title" style="--i:1">
-        <span>Saveurs du Laos.</span>
-        <span><i>&amp;</i> de Thaïlande.</span>
-        <small class="mono">Sa Bai Dee, restaurant laotien à Pontault-Combault</small>
-      </h1>
-    </section>
-
-    <section class="ed-sec" id="bienvenue" aria-labelledby="welcome-title">
-      <div class="ed-narrow">
-        <h2 class="mono ed-label reveal" id="welcome-title">La maison</h2>
-        <p class="ed-lead reveal">On cuisine le Laos comme à la maison : laab de bœuf au riz grillé, saucisse lao, salade de papaye pilée et riz gluant servi dans son panier en bambou. Les classiques thaïlandais complètent la carte. Tout est préparé à la commande.</p>
-        <p class="ed-word reveal"><span lang="lo">ສະບາຍດີ</span> <b>Sa-baï-dii</b>, le bonjour lao, qui veut dire bien-être.</p>
-      </div>
-    </section>
-
-    <section class="ed-sec ed-sec--line" id="incontournables" aria-labelledby="best-title">
-      <h2 class="mono ed-label reveal" id="best-title">Les incontournables</h2>
-      <ul class="dgrid">
-        <li class="dgrid__item reveal">
-          <div class="dgrid__ph"><img src="assets/img/tigre-qui-pleure.webp" alt="Tigre qui pleure" width="544" height="532" loading="lazy"></div>
-          <h3 class="dgrid__name">Tigre qui pleure</h3>
-          <p class="dgrid__meta"><b>25 €</b> Entrecôte grillée, sauce tamarin et piment maison</p>
-        </li>
-        <li class="dgrid__item reveal">
-          <div class="dgrid__ph"><img src="assets/img/plateau-papaye.webp" alt="Plateau papaye" width="562" height="1000" loading="lazy"></div>
-          <h3 class="dgrid__name">Plateau papaye</h3>
-          <p class="dgrid__meta"><b>35 €</b> Tam mak houng, saucisse lao, bœuf séché, à partager</p>
-        </li>
-        <li class="dgrid__item reveal">
-          <div class="dgrid__ph"><img src="assets/img/poisson-du-jardin.webp" alt="Poisson du jardin" width="750" height="1000" loading="lazy"></div>
-          <h3 class="dgrid__name">Poisson du jardin</h3>
-          <p class="dgrid__meta"><b>20 €</b> Filet de bar frit, citronnelle, noix de cajou</p>
-        </li>
-        <li class="dgrid__item reveal">
-          <div class="dgrid__ph"><img src="assets/img/pad-thai.webp" alt="Pad thaï crevettes" width="545" height="532" loading="lazy"></div>
-          <h3 class="dgrid__name">Pad thaï crevettes</h3>
-          <p class="dgrid__meta"><b>15 €</b> Nouilles de riz, cacahuètes, citron vert</p>
-        </li>
-        <li class="dgrid__item reveal">
-          <div class="dgrid__ph"><img src="assets/img/tom-yam-crevettes.webp" alt="Tom yam koung" width="544" height="532" loading="lazy"></div>
-          <h3 class="dgrid__name">Tom yam koung</h3>
-          <p class="dgrid__meta"><b>13 €</b> Soupe aux crevettes, tamarin, lait de coco</p>
-        </li>
-        <li class="dgrid__item reveal">
-          <div class="dgrid__ph"><img src="assets/img/mangue-riz-gluant.webp" alt="Riz gluant à la mangue" width="1000" height="750" loading="lazy"></div>
-          <h3 class="dgrid__name">Riz gluant à la mangue</h3>
-          <p class="dgrid__meta"><b>9 €</b> Mangue fraîche, riz gluant au lait de coco</p>
-        </li>
-      </ul>
-      <p class="ed-more reveal"><a class="ed-link" href="carte.html">Voir toute la carte</a></p>
-    </section>
-
-    <section class="duo" aria-label="Photos de plats">
-      <figure class="reveal"><img src="assets/img/poisson-du-jardin.webp" alt="Poisson du jardin, filet de bar frit aux herbes" width="750" height="1000" loading="lazy"></figure>
-      <figure class="reveal" style="--delay:.08s"><img src="assets/img/curry-rouge-poulet.webp" alt="Curry rouge au poulet et son panier de riz gluant" width="750" height="1000" loading="lazy"></figure>
-      <figure class="reveal" style="--delay:.16s"><img src="assets/img/loc-lac.webp" alt="Loc lac laotien avec œuf au plat" width="750" height="1000" loading="lazy"></figure>
-    </section>
-
-    <section class="ed-sec" id="formules" aria-labelledby="offers-title">
-      <h2 class="mono ed-label reveal" id="offers-title">Le midi, et pour les petits</h2>
-      <div class="menus">
-        <article class="menus__item reveal">
-          <h3>Menu midi</h3>
-          <p class="mono menus__price">Entrée + plat, 16 €</p>
-          <p>Nems ou gyoza, puis pad thaï, nouilles sautées, riz sauté ou poulet pané frit.</p>
-          <p class="mono menus__note">Du mardi au vendredi, le midi</p>
-        </article>
-        <article class="menus__item reveal" style="--delay:.08s">
-          <h3>Menu enfant</h3>
-          <p class="mono menus__price">Plat + boisson + glace, 11 €</p>
-          <p>Pad thaï, nouilles sautées, riz sauté ou poulet pané frit, au choix.</p>
-          <p class="mono menus__note">Glace Floup, parfum au choix</p>
-        </article>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__in">
+        <div>
+          <p class="hero__badge"><img src="assets/img/mark.svg" alt="" width="28" height="28">Restaurant laotien à Pontault-Combault</p>
+          <h1 id="hero-title"><span class="hl">Sabaidee&nbsp;!</span> La cuisine du Laos, comme à la maison.</h1>
+          <p class="hero__txt">Laab, salade de papaye pilée, saucisse lao et riz gluant servi dans son panier en bambou. Une adresse familiale, midi et soir, du mardi au dimanche.</p>
+          <div class="hero__actions">
+            <a class="btn" href="carte.html"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-book"/></svg>Voir la carte</a>
+            <a class="btn btn--line" href="tel:+33979661901"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Réserver une table</a>
+          </div>
+          <div class="hero__proof">
+            <a class="proof" href="https://www.google.com/maps/search/?api=1&amp;query=Sabaidee+Restaurant+Pontault-Combault" target="_blank" rel="noopener"><span class="stars" aria-hidden="true"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg></span><span><b>4,9 sur 5</b>, 414 avis Google</span></a>
+            <span class="status" id="open-status" aria-live="polite">Midi et soir</span>
+          </div>
+        </div>
+        <div class="hero__art">
+          <figure class="hero__main"><img src="assets/img/tigre-qui-pleure.webp" alt="Tigre qui pleure : entrecôte grillée tranchée, crudités et sauce tamarin" width="544" height="532" fetchpriority="high"></figure>
+          <figure class="hero__side"><img src="assets/img/plateau-papaye.webp" alt="Plateau papaye à partager, avec salade de papaye et saucisse lao" width="562" height="1000"></figure>
+          <p class="hero__sticker" aria-hidden="true"><span lang="lo">ສະບາຍດີ</span>Bienvenue chez nous</p>
+        </div>
       </div>
     </section>
 
-    <section class="ed-sec ed-sec--line" id="lieu" aria-labelledby="house-title">
-      <h2 class="mono ed-label reveal" id="house-title">Notre nouvelle maison</h2>
-      <p class="ed-lead ed-narrow reveal">Bois sculpté, pierre noire, lumières douces et une terrasse fleurie à l'arrière. Pour un déjeuner rapide, un dîner en famille ou une grande tablée.</p>
-      <div class="place2">
-        <figure class="reveal"><img src="assets/img/salle-71.webp" alt="La salle du 71, comptoir en bois sculpté et mur en pierre noire" width="640" height="640" loading="lazy"></figure>
-        <ul class="place2__list reveal">
-          <li><span class="mono">Terrasse</span>Au calme, avec parasols, dès les beaux jours.</li>
-          <li><span class="mono">Soirées match</span>Les grands matchs diffusés en direct.</li>
-          <li><span class="mono">Anniversaires</span>Groupes et fêtes, appelez-nous pour organiser.</li>
-          <li><span class="mono">À emporter</span>Par téléphone ou en livraison Deliveroo.</li>
+    <div class="band" role="presentation"></div>
+
+    <section class="sec sec--paper" id="bienvenue" aria-labelledby="welcome-title">
+      <div class="wrap welcome">
+        <figure class="welcome__ph reveal">
+          <img src="assets/img/salle-71.webp" alt="La salle du restaurant : comptoir en bois sculpté, tentures bordeaux et mur en pierre" width="640" height="640" loading="lazy">
+          <figcaption>La salle du 71, avenue Charles Rouxel.</figcaption>
+        </figure>
+        <div class="reveal" style="--d:.08s">
+          <p class="kicker">La maison</p>
+          <h2 class="h2" id="welcome-title">Une cuisine de famille, du Laos jusqu'à Pontault-Combault</h2>
+          <p class="welcome__word"><span lang="lo">ສະບາຍດີ</span><i>Sa-baï-dii : bonjour, et bien-être, en lao.</i></p>
+          <p class="lead">Chez nous, on cuisine le Laos comme à la maison. Les classiques thaïlandais complètent la carte pour ceux qui découvrent.</p>
+          <ul class="checks">
+            <li><svg aria-hidden="true"><use href="assets/img/icons.svg#i-check"/></svg><div><b>Les recettes lao de famille</b><span>Laab de bœuf au riz grillé, saucisse lao, tam mak houng.</span></div></li>
+            <li><svg aria-hidden="true"><use href="assets/img/icons.svg#i-basket"/></svg><div><b>Le riz gluant dans son panier</b><span>Servi à la lao, dans le tip khao en bambou tressé.</span></div></li>
+            <li><svg aria-hidden="true"><use href="assets/img/icons.svg#i-bowl"/></svg><div><b>Préparé à la commande</b><span>Et les classiques thaïlandais aussi : pad thaï, tom yam, currys.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="incontournables" aria-labelledby="best-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <div>
+            <p class="kicker">À goûter</p>
+            <h2 class="h2" id="best-title">Les incontournables</h2>
+          </div>
+          <a class="link" href="carte.html">Toute la carte, 86 plats <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+        </div>
+        <ul class="dishes">
+          <li class="dish reveal" style="--d:0.00s">
+            <div class="dish__ph"><img src="assets/img/tigre-qui-pleure.webp" alt="Tigre qui pleure" width="544" height="532" loading="lazy"></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>Tigre qui pleure</h3><span class="price">25 €</span></div>
+              <p>Entrecôte grillée, tranchée, avec sauce tamarin et piment maison.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--d:0.06s">
+            <div class="dish__ph"><img src="assets/img/plateau-papaye.webp" alt="Plateau papaye" width="562" height="1000" loading="lazy"></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>Plateau papaye</h3><span class="price">35 €</span></div>
+              <p>Tam mak houng, saucisse lao, bœuf séché et riz gluant.</p>
+              <span class="dish__tag">À partager</span>
+            </div>
+          </li>
+          <li class="dish reveal" style="--d:0.12s">
+            <div class="dish__ph"><img src="assets/img/poisson-du-jardin.webp" alt="Poisson du jardin" width="750" height="1000" loading="lazy"></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>Poisson du jardin</h3><span class="price">20 €</span></div>
+              <p>Filet de bar frit, citronnelle, herbes fraîches et noix de cajou.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--d:0.00s">
+            <div class="dish__ph"><img src="assets/img/pad-thai.webp" alt="Pad thaï crevettes" width="545" height="532" loading="lazy"></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>Pad thaï crevettes</h3><span class="price">15 €</span></div>
+              <p>Nouilles de riz sautées, cacahuètes et citron vert.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--d:0.06s">
+            <div class="dish__ph"><img src="assets/img/tom-yam-crevettes.webp" alt="Tom yam koung" width="544" height="532" loading="lazy"></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>Tom yam koung</h3><span class="price">13 €</span></div>
+              <p>Soupe aux crevettes, citronnelle, tamarin et lait de coco.</p>
+            </div>
+          </li>
+          <li class="dish reveal" style="--d:0.12s">
+            <div class="dish__ph"><img src="assets/img/mangue-riz-gluant.webp" alt="Riz gluant à la mangue" width="1000" height="750" loading="lazy"></div>
+            <div class="dish__body">
+              <div class="dish__top"><h3>Riz gluant à la mangue</h3><span class="price">9 €</span></div>
+              <p>Mangue fraîche et riz gluant au lait de coco.</p>
+              <span class="dish__tag">Dessert</span>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
 
-    <section class="ed-sec ed-sec--line" aria-labelledby="reviews-title">
-      <h2 class="mono ed-label reveal" id="reviews-title">Ils en parlent</h2>
-      <blockquote class="ed-quote reveal">« J'ai retrouvé les saveurs de notre cuisine… le riz gluant et la bière lao comme au bled. »</blockquote>
-      <p class="mono ed-src reveal"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sabaidee+Restaurant+Pontault-Combault" target="_blank" rel="noopener">4,9 sur 5, 414 avis Google</a></p>
+    <section class="offers" id="formules" aria-labelledby="offers-title">
+      <div class="band band--thin" role="presentation"></div>
+      <div class="sec">
+        <div class="wrap">
+          <div class="sec__head">
+            <div>
+              <p class="kicker">Formules</p>
+              <h2 class="h2" id="offers-title">Le midi, et pour les petits</h2>
+            </div>
+          </div>
+          <div class="offers__grid">
+            <article class="offer reveal">
+              <div class="offer__top"><h3>Menu midi</h3><p class="offer__price">16 €</p></div>
+              <p class="offer__what">Entrée + plat</p>
+              <p>Nems ou gyoza, puis pad thaï, nouilles sautées, riz sauté ou poulet pané frit.</p>
+              <p class="offer__when"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-clock"/></svg>Du mardi au vendredi, le midi</p>
+            </article>
+            <article class="offer reveal" style="--d:.08s">
+              <div class="offer__top"><h3>Menu enfant</h3><p class="offer__price">11 €</p></div>
+              <p class="offer__what">Plat + boisson + glace</p>
+              <p>Pad thaï, nouilles sautées, riz sauté ou poulet pané frit, au choix.</p>
+              <p class="offer__when"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-heart"/></svg>Glace Floup, parfum au choix</p>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="band band--thin" role="presentation"></div>
     </section>
 
-    <section class="ed-sec ed-sec--line" id="infos" aria-labelledby="info-title">
-      <h2 class="mono ed-label reveal" id="info-title">Nous trouver</h2>
-      <div class="find">
-        <div class="find__col">
-          <h3>Horaires</h3>
-          <p class="status mono" id="open-status" aria-live="polite">Horaires</p>
-          <table class="hours" id="hours">
-            <caption class="sr-only">Horaires d'ouverture</caption>
-            <tbody>
-              <tr data-day="1"><th scope="row">Lundi</th><td class="closed">Fermé</td></tr>
-              <tr data-day="2"><th scope="row">Mardi</th><td>12h – 14h30, 19h – 22h30</td></tr>
-              <tr data-day="3"><th scope="row">Mercredi</th><td>12h – 14h30, 19h – 22h30</td></tr>
-              <tr data-day="4"><th scope="row">Jeudi</th><td>12h – 14h30, 19h – 22h30</td></tr>
-              <tr data-day="5"><th scope="row">Vendredi</th><td>12h – 14h30, 19h – 22h30</td></tr>
-              <tr data-day="6"><th scope="row">Samedi</th><td>12h – 14h30, 19h – 22h30</td></tr>
-              <tr data-day="0"><th scope="row">Dimanche</th><td>12h – 14h30, 19h – 22h30</td></tr>
-            </tbody>
-          </table>
+    <section class="sec" id="lieu" aria-labelledby="house-title">
+      <div class="wrap place">
+        <div class="place__pics reveal">
+          <figure><img src="assets/img/salle-71.webp" alt="La salle, tables en bois et suspensions en rotin" width="640" height="640" loading="lazy"></figure>
+          <figure><img src="assets/img/terrasse.webp" alt="La terrasse à l'arrière, avec parasols et fauteuils" width="361" height="640" loading="lazy"></figure>
         </div>
-        <div class="find__col">
-          <h3>Adresse</h3>
-          <p>71 avenue Charles Rouxel<br>77340 Pontault-Combault</p>
-          <p class="find__small">RER E, gare d'Émerainville – Pontault-Combault. Accès PMR.</p>
-          <a class="ed-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sabaidee+Restaurant+71+Avenue+Charles+Rouxel+77340+Pontault-Combault" target="_blank" rel="noopener">Itinéraire</a>
-        </div>
-        <div class="find__col">
-          <h3>Réserver</h3>
-          <p><a href="tel:+33979661901">09 79 66 19 01</a></p>
-          <p class="find__small">Réservation et vente à emporter</p>
-          <p><a class="ed-link" href="https://deliveroo.fr/fr/menu/paris/pontault-combault/sabaidee-pontault-combault" target="_blank" rel="noopener">Livraison Deliveroo</a></p>
-          <p><a class="ed-link" href="https://www.instagram.com/sabai_dee77/" target="_blank" rel="noopener">Instagram</a></p>
+        <div class="reveal" style="--d:.08s">
+          <p class="kicker">Le lieu</p>
+          <h2 class="h2" id="house-title">Notre nouvelle maison, au 71</h2>
+          <p class="lead" style="margin-top:16px">Bois sculpté, pierre noire, tentures bordeaux et une terrasse au calme à l'arrière. Pour un déjeuner rapide, un dîner en famille ou une grande tablée.</p>
+          <ul class="feats">
+            <li><svg aria-hidden="true"><use href="assets/img/icons.svg#i-sun"/></svg><b>Terrasse</b><span>Au calme, avec parasols, dès les beaux jours.</span></li>
+            <li><svg aria-hidden="true"><use href="assets/img/icons.svg#i-tv"/></svg><b>Soirées match</b><span>Les grands matchs diffusés en direct.</span></li>
+            <li><svg aria-hidden="true"><use href="assets/img/icons.svg#i-cake"/></svg><b>Anniversaires</b><span>Groupes et fêtes : appelez-nous pour organiser.</span></li>
+            <li><svg aria-hidden="true"><use href="assets/img/icons.svg#i-bag"/></svg><b>À emporter</b><span>Par téléphone, ou en livraison Deliveroo.</span></li>
+          </ul>
         </div>
       </div>
-      <div class="map reveal" id="map" data-src="https://www.google.com/maps?q=Sabaidee+Restaurant,+71+Avenue+Charles+Rouxel,+77340+Pontault-Combault&amp;output=embed">
-        <div class="map__gate">
-          <p class="mono map__h">Plan Google Maps</p>
-          <p class="map__txt">Pour afficher le plan, Google Maps doit déposer des cookies et recevoir votre adresse IP. Rien n'est chargé tant que vous n'avez pas accepté.</p>
-          <p class="map__actions">
-            <button type="button" class="ed-link" id="map-accept">Accepter et afficher le plan</button>
-            <a class="ed-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sabaidee+Restaurant+71+Avenue+Charles+Rouxel+77340+Pontault-Combault" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
-          </p>
-        </div>
+    </section>
+
+    <section class="sec sec--straw" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <h2 class="sr-only" id="reviews-title">Avis des clients</h2>
+        <figure class="review reveal">
+          <span class="stars" aria-hidden="true"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg><svg aria-hidden="true"><use href="assets/img/icons.svg#i-star"/></svg></span>
+          <blockquote>« J'ai retrouvé les saveurs de notre cuisine… le riz gluant et la bière lao comme au bled. »</blockquote>
+          <figcaption>Avis Google</figcaption>
+          <p class="review__src"><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Sabaidee+Restaurant+Pontault-Combault" target="_blank" rel="noopener">4,9 sur 5, 414 avis Google <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></a></p>
+        </figure>
       </div>
-      <p class="map__revoke" id="map-revoke" hidden><button type="button" class="mono">Retirer mon accord pour Google Maps</button></p>
+    </section>
+
+    <section class="sec" id="infos" aria-labelledby="info-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <div>
+            <p class="kicker">Infos pratiques</p>
+            <h2 class="h2" id="info-title">Venir nous voir</h2>
+          </div>
+        </div>
+        <div class="info">
+          <div class="card">
+            <h3 class="card__h"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-clock"/></svg>Horaires</h3>
+            <table class="hours" id="hours">
+              <caption class="sr-only">Horaires d'ouverture</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row">Lundi</th><td class="closed">Fermé</td></tr>
+                <tr data-day="2"><th scope="row">Mardi</th><td>12h – 14h30, 19h – 22h30</td></tr>
+                <tr data-day="3"><th scope="row">Mercredi</th><td>12h – 14h30, 19h – 22h30</td></tr>
+                <tr data-day="4"><th scope="row">Jeudi</th><td>12h – 14h30, 19h – 22h30</td></tr>
+                <tr data-day="5"><th scope="row">Vendredi</th><td>12h – 14h30, 19h – 22h30</td></tr>
+                <tr data-day="6"><th scope="row">Samedi</th><td>12h – 14h30, 19h – 22h30</td></tr>
+                <tr data-day="0"><th scope="row">Dimanche</th><td>12h – 14h30, 19h – 22h30</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card">
+            <h3 class="card__h"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-pin"/></svg>Adresse</h3>
+            <p>71 avenue Charles Rouxel<br>77340 Pontault-Combault</p>
+            <p>RER E, gare d'Émerainville – Pontault-Combault. Accès PMR.</p>
+            <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sabaidee+Restaurant+71+Avenue+Charles+Rouxel+77340+Pontault-Combault" target="_blank" rel="noopener">Itinéraire <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+          </div>
+          <div class="card">
+            <h3 class="card__h"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Réserver</h3>
+            <a class="big" href="tel:+33979661901">09 79 66 19 01</a>
+            <p>Réservation et vente à emporter.</p>
+            <div class="card__links">
+              <a class="link" href="https://deliveroo.fr/fr/menu/paris/pontault-combault/sabaidee-pontault-combault" target="_blank" rel="noopener">Livraison Deliveroo <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+              <a class="link" href="https://www.instagram.com/sabai_dee77/" target="_blank" rel="noopener">Instagram <svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="map" id="map" data-src="https://www.google.com/maps?q=Sabaidee+Restaurant,+71+Avenue+Charles+Rouxel,+77340+Pontault-Combault&amp;output=embed">
+          <div class="map__gate">
+            <svg aria-hidden="true"><use href="assets/img/icons.svg#i-pin"/></svg>
+            <p class="map__h">Plan Google Maps</p>
+            <p class="map__txt">Pour afficher le plan, Google Maps doit déposer des cookies et recevoir votre adresse IP. Rien n'est chargé tant que vous n'avez pas accepté.</p>
+            <p class="map__actions">
+              <button type="button" class="btn" id="map-accept">Accepter et afficher le plan</button>
+              <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Sabaidee+Restaurant+71+Avenue+Charles+Rouxel+77340+Pontault-Combault" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
+            </p>
+          </div>
+        </div>
+        <p class="map__revoke" id="map-revoke" hidden><button type="button">Retirer mon accord pour Google Maps</button></p>
+      </div>
     </section>
   </main>
 
-  <footer class="ed-foot">
-    <div class="ed-foot__in">
-      <img class="ed-foot__mark" src="assets/img/emblem.svg" alt="" width="64" height="64">
-      <div><p class="mono ed-foot__h">Le restaurant</p><p>71 avenue Charles Rouxel<br>77340 Pontault-Combault</p></div>
-      <div><p class="mono ed-foot__h">Horaires</p><p>Du mardi au dimanche<br>12h – 14h30, 19h – 22h30</p></div>
-      <div><p class="mono ed-foot__h">Contact</p><p><a href="tel:+33979661901">09 79 66 19 01</a><br><a href="https://www.instagram.com/sabai_dee77/" target="_blank" rel="noopener">Instagram</a></p></div>
+  <div class="band" role="presentation"></div>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot__in">
+        <div>
+          <a class="brand" href="#top"><img src="assets/img/mark.svg" alt="" width="44" height="44"><span><span class="brand__name">Sa Bai Dee</span><span class="brand__sub">Cuisine Laos</span></span></a>
+          <p class="foot__about">Restaurant laotien familial à Pontault-Combault. Sur place, en terrasse ou à emporter.</p>
+        </div>
+        <div><p class="foot__h">Adresse</p><p>71 avenue Charles Rouxel<br>77340 Pontault-Combault</p></div>
+        <div><p class="foot__h">Horaires</p><p>Du mardi au dimanche<br>12h – 14h30, 19h – 22h30<br>Fermé le lundi</p></div>
+        <div><p class="foot__h">Contact</p><p><a href="tel:+33979661901">09 79 66 19 01</a><br><a href="https://www.instagram.com/sabai_dee77/" target="_blank" rel="noopener">Instagram</a><br><a href="carte.html">La carte</a></p></div>
+      </div>
+      <div class="foot__legal"><span>© <span id="year">2026</span> Sa Bai Dee, Pontault-Combault</span><span>Cuisine laotienne et thaïlandaise</span></div>
     </div>
-    <div class="ed-foot__legal mono"><span>© <span id="year">2026</span> Sa Bai Dee</span><a href="carte.html">La carte</a></div>
   </footer>
 
   <div class="mobile-bar" id="mobile-bar">
-    <a class="btn" href="carte.html">La carte</a>
-    <a class="btn btn--line" href="tel:+33979661901"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Appeler</a>
+    <a class="btn" href="carte.html"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-book"/></svg>La carte</a>
+    <a class="btn btn--line" href="tel:+33979661901"><svg class="ico" aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg>Appeler</a>
   </div>
 
-  <script>requestAnimationFrame(function(){document.body.classList.add('is-loaded')});</script>
   <script src="assets/js/vendor/lenis-1.3.4.min.js" defer></script>
-  <script src="assets/js/main.js?v=16" defer></script>
+  <script src="assets/js/main.js?v=20" defer></script>
 </body>
 </html>

@@ -25,7 +25,8 @@
   /* Scroll-spy */
   var current = null;
   function spy() {
-    var offset = 64 + 52 + 24;
+    var hd = document.querySelector('.head'), mn = document.querySelector('.menu-nav');
+    var offset = (hd ? hd.offsetHeight : 72) + (mn ? mn.offsetHeight : 60) + 16;
     var active = null;
     sections.forEach(function (s) {
       if (s.hidden) return;
